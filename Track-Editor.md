@@ -17,6 +17,9 @@ The track editor is a place where you can place blocks to build a track. The edi
 ## 12 - Block Groups
 ## 13 - Trigger Groups
 ## 14 - Donation Button
+This button allows you to donate money to the author of TMUnlimiter.
 ## 15 - Embed Block
-## 16 - Block Pager
-## 17 - Track Details
+This button allows you to embed a custom block into a track. This button appears when the user selects a custom block or a block already embedded in the track. Native blocks (such as united blocks or add-on blocks) cannot be embedded into a track. Custom blocks can only be embedded into tracks created with the TMUnlimiter 2.0 track version, otherwise the button will not appear.
+## 16 - Hierarchy Pager
+## 17 - Track Information
+Basic information about track being currently edited, from top to bottom: Track name, author login, author time and track weight.
