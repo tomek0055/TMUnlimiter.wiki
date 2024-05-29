@@ -197,10 +197,6 @@ float y;
 ``WritableStream``
 ### Methods
 ### Fields
-## class TrackManiaPlayer::CheckPointTimeScore
-``TrackManiaPlayer::CheckPointTimeScore``
-### Methods
-### Fields
 ## class array<T>
 ``array``
 ### Methods
@@ -313,6 +309,10 @@ float y;
 ``TrackManiaLocalPlayer``
 ### Methods
 ### Fields
+## class TrackManiaPlayer::CheckPointTimeScore
+``TrackManiaPlayer::CheckPointTimeScore``
+### Methods
+### Fields
 ## class TrackManiaPlayer
 ``TrackManiaPlayer``
 ### Methods
@@ -349,3 +349,60 @@ float y;
 ``Console``
 ### Methods
 ### Fields
+## namespace Math
+### Functions
+```angelscript
+int abs(int i);
+float abs(float f);
+float sin(float f);
+float asin(float f);
+float cos(float f);
+float acos(float f);
+float tan(float f);
+float atan(float f);
+float atan2(float y, float x);
+float exp(float f);
+float pow(float x, float y);
+float sqrt(float f);
+float log(float f);
+float log2(float f);
+float log10(float f);
+float floor(float f);
+float ceil(float f);
+float round(float f);
+int min(int x, int y);
+uint min(uint x, uint y);
+float min(float x, float y);
+double min(double x, double y);
+int max(int x, int y);
+uint max(uint x, uint y);
+float max(float x, float y);
+double max(double x, double y);
+int clamp(int value, int min, int max);
+uint clamp(uint value, uint min, uint max);
+float clamp(float value, float min, float max);
+double clamp(double value, double min, double max);
+bool isNaN(float x);
+bool isInfinite(float x);
+uint rand(uint min, uint max);
+float rand(float min, float max);
+float degToRad(float deg);
+float radToDeg(float rad);
+```
+### Fields
+```angelscript
+/* PI number */
+double PI;
+/* The lower maximum value for the ``int`` type */
+int INT32_MIN;
+/* The upper maximum value for the ``int`` type */
+int INT32_MAX;
+/* The lower maxiumum value for the ``int64`` type */
+int64 INT64_MIN;
+/* The upper maximum value for the ``int64`` type */
+int64 INT64_MAX;
+/* The maximum value for the ``uint`` type */
+uint UINT32_MAX;
+/* The maximum value for the ``uint64`` type */
+uint64 UINT64_MAX;
+```
