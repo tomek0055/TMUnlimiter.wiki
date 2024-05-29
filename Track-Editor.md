@@ -12,6 +12,10 @@ The track editor is a place where you can place blocks to build a track. The edi
 ## 6. Block Properties
 ## 7. Block Visibility
 ## 8. Camera Settings
+<div align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/8eb43ddf-55ba-450f-a30d-717f2e59af80"></div>
+
+*<p align="center">The camera settings interface.</p>*
+
 ## 9. Miscellaneous
 ## 10. Parameter Sets
 ## 11. Scripts
