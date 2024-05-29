@@ -21,5 +21,6 @@ This button allows you to donate money to the author of TMUnlimiter.
 ## 15 - Embed Block
 This button allows you to embed a custom block into a track. This button appears when the user selects a custom block or a block already embedded in the track. Native blocks (such as united blocks or add-on blocks) cannot be embedded into a track. Custom blocks can only be embedded into tracks created with the TMUnlimiter 2.0 track version, otherwise the button will not appear.
 ## 16 - Hierarchy Pager
+The hierarchy pager appears when the current hierarchy (the level you are on) has more than 9 entries. There is no limit to the number of pages you can have.
 ## 17 - Track Information
 Basic information about the track currently being edited, from top to bottom: Track name, author login, author time and track weight.
