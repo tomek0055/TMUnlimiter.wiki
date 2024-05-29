@@ -1,10 +1,22 @@
 The track editor is a place where you can place blocks to build a track. The editor interface in TMUnlimiter has been completely redesigned compared to the editor interface found in the vanilla version of the game. This is because the old editor interface was too big and did not offer a sensible way to add new functionality.
 
-![image](https://github.com/tomek0055/TMUnlimiter/assets/2242434/52b5045a-21a3-4ded-a788-ab1747813061)
+<div align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/52b5045a-21a3-4ded-a788-ab1747813061"></div>
+
 *<p align="center">The track editor interface with the labelled parts that will be described later.</p>*
 
 # Track editor features
 ## 1. Block Offset and Block Origin
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/aa90bbc4-8482-4824-b952-e251790416ef"/></td>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/fee9fa21-7544-4d06-a918-30eb41ee9d9a"/></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Block offset part of the interface.</i></td>
+        <td align="center"><i>Block origin part of the interface.</i></td>
+    </tr>
+</table>
+
 ## 2. Block Rotation
 ## 3. Block Scale
 ## 4. Block Motion
