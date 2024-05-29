@@ -172,183 +172,1123 @@ float y;
 ## class Vec3
 ``Vec3`` is a set of three floats for the X, Y and Z axis.
 ### Methods
+```angelscript
+Vec3();
+Vec3(float v);
+Vec3(float x, float y, float z);
+Vec3 opAdd(const float&in value) const;
+Vec3 opSub(const float&in value) const;
+Vec3 opMul(const float&in value) const;
+Vec3 opDiv(const float&in value) const;
+Vec3 opAdd(const Vec3&in value) const;
+Vec3 opSub(const Vec3&in value) const;
+Vec3 opMul(const Vec3&in value) const;
+Vec3 opDiv(const Vec3&in value) const;
+Vec3& opAddAssign(const float&in value);
+Vec3& opSubAssign(const float&in value);
+Vec3& opMulAssign(const float&in value);
+Vec3& opDivAssign(const float&in value);
+Vec3& opAddAssign(const Vec3&in value);
+Vec3& opSubAssign(const Vec3&in value);
+Vec3& opMulAssign(const Vec3&in value);
+Vec3& opDivAssign(const Vec3&in value);
+bool opEquals(const Vec3&in value) const;
+string toString() const;
+float angle(const Vec3&in value);
+float distance(const Vec3&in value);
+float dot(const Vec3&in value);
+void mult(const Mat3&in value);
+void mult(const Iso4&in value);
+```
 ### Fields
+```angelscript
+/* X Axis */
+float x;
+/* Y Axis */
+float y;
+/* Z Axis */
+float z;
+```
 ## class Mat3
 ``Mat3`` is a representation of the 3x3 matrix.
 ### Methods
+```angelscript
+Mat3();
+void transpose();
+uint inverse();
+void mult(const Mat3&in other);
+void leftMult(const Mat3&in other);
+void set(const Quat&in quat);
+void setRotateX(float x);
+void setRotateY(float y);
+void setRotateZ(float z);
+void setIdentity();
+```
 ### Fields
+```angelscript
+Vec3 x;
+Vec3 y;
+Vec3 z;
+```
 ## class Iso4
 ``Iso4`` is a representation of the 3x3 matrix with the position component.
 ### Methods
+```angelscript
+Iso4();
+void getUp(Vec3&out result) const;
+void getDir(Vec3&out result) const;
+void inverse();
+void setIdentity();
+void mult(const Iso4&inout other);
+void setRotateX(float x);
+void setRotateY(float y);
+void setRotateZ(float z);
+```
 ### Fields
+```angelscript
+Mat3 rotation;
+Vec3 position;
+```
 ## class Quat
 ``Quat`` is a representation of the quaternion.
 ### Methods
+```angelscript
+Quat();
+Quat(float x, float y, float z, float w);
+void getYawPitchRoll(float&out yaw, float&out pitch, float&out roll) const;
+void setYawPitchRoll(float yaw, float pitch, float roll);
+void mult(const Quat&in other);
+void set(const Mat3&in other);
+```
 ### Fields
+```angelscript
+float x;
+float y;
+float z;
+float w;
+```
 ## class Color
 ``Color`` is a set of four floats in <0, 1> range for the red, green, blue and alpha color components.
 ### Methods
+```angelscript
+Color();
+Color(float r, float g, float b, float a);
+Vec3 getHsv() const;
+Vec3 getHsl() const;
+void setHsv(const Vec3&in hsv);
+void setHsl(const Vec3&in hsl);
+void setByteRgb(uint8 r, uint8 g, uint8 b);
+void setByteRgba(uint8 r, uint8 g, uint8 b, uint8 a);
+```
 ### Fields
+```angelscript
+float r;
+float g;
+float b;
+float a;
+```
 ## class ReadableStream
 ``ReadableStream``
 ### Methods
+```angelscript
+~ReadableStream();
+ReadableStream();
+ReadableStream& opAssign(const ReadableStream&in other);
+ReadableStream& opAssign(const WritableStream&in other);
+void skipData(uint length);
+int8 readInt8() const;
+int16 readInt16() const;
+int readInt32() const;
+int64 readInt64() const;
+uint8 readNat8() const;
+uint16 readNat16() const;
+uint readNat32() const;
+uint64 readNat64() const;
+float readFloat() const;
+double readDouble() const;
+void readString(string&inout value) const;
+void readData(array<uint8>&inout value, uint length) const;
+void reset();
+```
 ### Fields
+```angelscript
+const uint size;
+const uint currentOffset;
+```
 ## class WritableStream
 ``WritableStream``
 ### Methods
+```angelscript
+~WritableStream();
+WritableStream();
+WritableStream& opAssign(const ReadableStream&in other);
+WritableStream& opAssign(const WritableStream&in other);
+void writeInt8(int8 value);
+void writeInt16(int16 value);
+void writeInt32(int value);
+void writeInt64(int64 value);
+void writeNat8(uint8 value);
+void writeNat16(uint16 value);
+void writeNat32(uint value);
+void writeNat64(uint64 value);
+void writeFloat(float value);
+void writeDouble(double value);
+void writeString(const string&in value);
+void writeData(const array<uint8>&in value);
+void reset();
+```
 ### Fields
+```angelscript
+const uint size;
+const uint currentOffset;
+```
 ## class array<T>
 ``array``
 ### Methods
+```angelscript
+~array();
+array(int&in type);
+uint add(const T&in value);
+void removeAt(uint index, uint count = 1);
+T& opIndex(uint index);
+const T& opIndex(uint index) const;
+string toString() const;
+array<T>& opAssign(const array<T>&in other);
+void insertAt(uint index, const T&in value);
+uint find(const bool&in value) const;
+uint find(const int8&in value) const;
+uint find(const int16&in value) const;
+uint find(const int&in value) const;
+uint find(const int64&in value) const;
+uint find(const uint8&in value) const;
+uint find(const uint16&in value) const;
+uint find(const uint&in value) const;
+uint find(const uint64&in value) const;
+uint find(const float&in value) const;
+uint find(const double&in value) const;
+uint find(const string&in value) const;
+uint find(const Nat3&in value) const;
+uint find(const Vec2&in value) const;
+uint find(const Vec3&in value) const;
+uint find(const Mat3&in value) const;
+uint find(const Iso4&in value) const;
+uint find(const Quat&in value) const;
+uint find(const Color&in value) const;
+uint find(const ReadableStream&in value) const;
+uint find(const WritableStream&in value) const;
+uint find(const TrackManiaPlayer::CheckPointTimeScore&in value) const;
+```
 ### Fields
+```angelscript
+const uint length;
+```
 ## class GameCamVal
 ``GameCamVal``
 ### Methods
+```angelscript
+~GameCamVal();
+GameCamVal();
+```
 ### Fields
+```angelscript
+Iso4 location;
+float fov;
+float focusZ;
+float lensSize;
+float nearZ;
+float farZ;
+Vec3 speed;
+int field_0x50;
+int followedGameMobilId;
+bool followAboveWater;
+```
 ## class FuncKeysReal
 ``FuncKeysReal``
 ### Methods
+```angelscript
+uint addPair();
+Vec2 getPair(uint pairIndex) const;
+void setPair(uint pairIndex, const Vec2&in pair);
+void removePair(uint pairIndex);
+uint getPairCount() const;
+FuncKeysReal& opAssign(const FuncKeysReal&in other);
+```
 ### Fields
+```angelscript
+FuncKeysReal::Interpolation interpolation;
+```
 ## class PlugBitmap
 ``PlugBitmap``
 ### Methods
+```angelscript
+TexFilter get_texFilter() const;
+void set_texFilter(TexFilter texFilter);
+uint getWidth() const;
+uint getHeight() const;
+Color getPixel(uint x, uint y) const;
+void setPixel(uint x, uint y, const Color&in color);
+void setDirty();
+```
 ### Fields
 ## class MediaTrackerBlock
 ``MediaTrackerBlock``
 ### Methods
+```angelscript
+float getStartTime() const;
+float getEndTime() const;
+bool isVisible() const;
+Iso4 getLocation() const;
+void reset();
+void setLocation(const Iso4&in location);
+MediaTrackerBlock::Type getType() const;
+void image_setImage(PlugBitmap@ bitmap);
+string text_getText() const;
+void text_setText(const string&in text);
+Color transitionFade_getColor() const;
+void transitionFade_setColor(const Color&in color);
+uint triangles_getVertexCount() const;
+Vec3 triangles_getVertexCoord(uint vertexIndex) const;
+Vec3 triangles_getVertexNormal(uint vertexIndex) const;
+Color triangles_getVertexColor(uint vertexIndex) const;
+void triangles_setVertexCoord(uint vertexIndex, const Vec3&in vertexCoord);
+void triangles_setVertexNormal(uint vertexIndex, const Vec3&in vertexNormal);
+void triangles_setVertexColor(uint vertexIndex, const Color&in vertexColor);
+```
 ### Fields
 ## class MediaTrackerTrack
 ``MediaTrackerTrack``
 ### Methods
 ### Fields
+```angelscript
+const string name;
+const array<MediaTrackerBlock@const> blocks;
+```
 ## class MediaTrackerClip
 ``MediaTrackerClip``
 ### Methods
 ### Fields
+```angelscript
+const array<MediaTrackerTrack@const> tracks;
+const string name;
+```
 ## class MediaTrackerClipGroup
 ``MediaTrackerClipGroup``
 ### Methods
 ### Fields
+```angelscript
+const array<MediaTrackerClip@const> clips;
+```
 ## class MediaTrackerClipPlayer
 ``MediaTrackerClipPlayer``
 ### Methods
+```angelscript
+void stop();
+void play(const MediaTrackerClip@const clip);
+void setPlaySpeed(float playSpeed);
+bool isPlaying() const;
+```
 ### Fields
+```angelscript
+const MediaTrackerClip@const clip;
+float currentTime;
+```
 ## class BlockGroup
 ``BlockGroup``
 ### Methods
+```angelscript
+string get_name() const;
+```
 ### Fields
 ## class BlockSettings
 ``BlockSettings``
 ### Methods
+```angelscript
+bool isOffsetApplied() const;
+bool isRotationApplied() const;
+bool isScaleApplied() const;
+bool isMotionApplied() const;
+bool isOriginOffsetApplied() const;
+Vec3 getOffset() const;
+Vec3 getRotation() const;
+Vec3 getScale() const;
+Vec3 getOriginOffset() const;
+bool isInBlockGroup(const BlockGroup&inout blockGroup) const;
+bool isDynamic() const;
+bool isInvisible() const;
+bool isNonCollidable() const;
+BlockSettings::SpawnPointAlterMethod getSpawnPointAlterMethod() const;
+BlockSettings::BlockTriggerActivationMethod getBlockTriggerActivationMethod() const;
+BlockSettings::RespawnCapability getRespawnCapability() const;
+Vec3 getManualSpawnPointLocation() const;
+Vec3 getManualSpawnPointRotation() const;
+```
 ### Fields
 ## class GameBlockState
 ``GameBlockState``
 ### Methods
+```angelscript
+bool isVisible() const;
+bool isCollidable() const;
+Vec3 getPosition() const;
+Quat getRotation() const;
+bool canChangeLocation() const;
+void setPosition(const Vec3&in position);
+void setRotation(const Quat&in rotation);
+bool canChangeFlags() const;
+void setFlags(FlagOption IsInvisible, FlagOption IsNonCollidable);
+```
 ### Fields
 ## class GameBlock
 ``GameBlock``
 ### Methods
+```angelscript
+string get_id() const;
+string get_collection() const;
+string get_author() const;
+GameBlockState@const getBlockState();
+const GameBlockState@const getBlockState() const;
+const BlockSettings@const get_blockSettings() const;
+```
 ### Fields
+```angelscript
+const BlockType blockType;
+const WaypointType waypointType;
+const Nat3 coord;
+const CardinalDir direction;
+```
 ## class ParameterSet
 ``ParameterSet``
 ### Methods
+```angelscript
+string get_name() const;
+```
 ### Fields
 ## class TriggerGroup
 ``TriggerGroup``
 ### Methods
+```angelscript
+string get_name() const;
+```
 ### Fields
 ## class GameChallenge
 ``GameChallenge``
 ### Methods
+```
+string get_challengeId() const;
+string get_challengeCollection() const;
+string get_challengeAuthor() const;
+string get_decorationId() const;
+string get_decorationCollection() const;
+string get_decorationAuthor() const;
+string get_vehicleId() const;
+string get_vehicleCollection() const;
+string get_vehicleAuthor() const;
+const BlockGroup@const getBlockGroup(const string&in blockGroupName) const;
+const ParameterSet@const getParameterSet(const string&in parameterSetName) const;
+const TriggerGroup@const getTriggerGroup(const string&in triggerGroupName) const;
+```
 ### Fields
+```angelscript
+const array<GameBlock@const> blocks;
+const Nat3 size;
+const string name;
+MediaTrackerClip@const introClip;
+MediaTrackerClip@const globalClip;
+MediaTrackerClipGroup@const inGameClipGroup;
+MediaTrackerClipGroup@const endRaceClipGroup;
+```
 ## class HmsStateDyna
 ``HmsStateDyna``
 ### Methods
 ### Fields
+```angelscript
+Quat rotation;
+Vec3 location;
+Vec3 linearSpeed;
+Vec3 addLinearSpeed;
+Vec3 angularSpeed;
+Vec3 force;
+Vec3 torque;
+Vec3 inverseInertiaTensor;
+Vec3 notTweakedLinearSpeed;
+```
 ## class HmsDyna
 ``HmsDyna``
 ### Methods
 ### Fields
+```angelscript
+bool hasAngularVelocityLimit;
+float angularVelocityLimit;
+HmsStateDyna previousState;
+HmsStateDyna currentState;
+HmsStateDyna tempState;
+array<Vec3> replacements;
+bool hasReplacement;
+```
 ## class VehicleCarTuning
 ``VehicleCarTuning``
 ### Methods
+```angelscript
+string get_name() const;
+float get_steerSlowDownCoef() const;
+void set_steerSlowDownCoef(float steerSlowDownCoef);
+uint get_steerSlowDownFadeInDuration() const;
+void set_steerSlowDownFadeInDuration(uint steerSlowDownFadeInDuration);
+uint get_steerSlowDownFadeOutDuration() const;
+void set_steerSlowDownFadeOutDuration(uint steerSlowDownFadeOutDuration);
+float get_mass() const;
+void set_mass(float mass);
+float get_inertiaMass() const;
+void set_inertiaMass(float inertiaMass);
+Vec3 getInertiaHalfDiag() const;
+void setInertiaHalfDiag(const Vec3&in inertiaHalfDiag);
+float get_cmAftFore() const;
+void set_cmAftFore(float cmAftFore);
+float get_cmDownUp() const;
+void set_cmDownUp(float cmDownUp);
+float get_maxDistPerStep() const;
+void set_maxDistPerStep(float maxDistPerStep);
+PlugSurfaceMaterialId get_tireMaterial() const;
+void set_tireMaterial(PlugSurfaceMaterialId tireMaterial);
+float get_m6MaxRpm() const;
+void set_m6MaxRpm(float m6MaxRpm);
+```
 ### Fields
+```angelscript
+float field_0x18;
+float field_0x1c;
+float field_0x20;
+FuncKeysReal@ waterSplashFromSpeed;
+float field_0x28;
+float maxSpeed;
+float reverseMaxSpeed;
+FuncKeysReal@ accelCurve;
+float field_0x38;
+float field_0x3c;
+float brakeBase;
+float brakeCoef;
+float brakeMax;
+float brakeMaxDynamic;
+float field_0x50;
+float field_0x54;
+float groundSlowDownBase;
+float groundSlowDownCoef;
+float limitToMaxSpeedForce;
+float slopeSpeedGainLimit;
+FuncKeysReal@ lateralContactSlowDown;
+float steerRadiusMin;
+float steerRadiusCoef;
+float steerLowSpeed;
+FuncKeysReal@ steerSlowDown;
+bool noSteerSlowDownWhenSlipping;
+uint m5KeepNoSteerSlowDownWhenSlippingDuration;
+uint steerDurationBeforeSteerSlowDown;
+float steerSpeed;
+float steerGroundTorque;
+float steerGroundTorqueSlippingCoef;
+FuncKeysReal@ steerDriveTorque;
+float sideFriction1;
+float sideFriction2;
+FuncKeysReal@ maxSideFriction;
+float maxSideFrictionSliding;
+float maxSideFrictionBlendCoef;
+FuncKeysReal@ rolloverLateral;
+FuncKeysReal@ rolloverLateralFromAngle;
+float rolloverAxial;
+float steerAngleMax;
+float slipAngleForceMax;
+float slipAngleForceCoef1;
+float slipAngleForceCoef2;
+float lateralSlopeAdherenceMin;
+float lateralSlopeAdherenceMax;
+float axialSlopeAdherenceMin;
+float axialSlopeAdherenceMax;
+float steerMaxBlend;
+float angularSpeedYImpulseBlend;
+float angularSpeedImpulseScale;
+float turboBoost;
+float turbo2Boost;
+uint turboDuration;
+uint turbo2Duration;
+float rubberBallElasticity;
+float jumpImpulseVal;
+float glidingGravityCoef;
+uint gearCount;
+uint minGear;
+float absorbingValKi;
+float absorbingValKa;
+float absorbingValMin;
+float absorbingValMax;
+float absorbingValRest;
+float debugAbsorbCoef;
+float relSpeedMultCoef;
+float angularSpeedClamp;
+float linearSpeed2PositiveDeltaMax;
+float linearFluidFrictionCoef;
+float angularFluidFrictionCoef1;
+float angularFluidFrictionCoef2;
+float gravityCoef;
+float gravityCoefAir;
+float bodyFrictionCoef_Concrete;
+float bodyFrictionCoef_Metal;
+float bodyRestCoef_Metal;
+float bodyRestCoef_Concrete;
+float wheelFrictionCoef_Concrete;
+float wheelRestCoef_Concrete;
+float wheelFrictionCoef_Metal;
+float wheelRestCoef_Metal;
+bool isFakeEngine;
+float absorbTension;
+float twistAngle;
+float m4SteerTorqueCoef;
+float m4LateralFrictionTorque;
+float m4LateralFrictionSquareTorque;
+float m4LateralFrictionForce;
+float m4LateralFrictionSquareForce;
+float m4LeaveSplippingSpeed;
+FuncKeysReal@ m4SteerRadiusFromSpeed;
+float steerRadiusWhenSlippingCoef;
+FuncKeysReal@ m4MaxFrictionForceFromSpeed;
+float maxFrictionForceWhenSlippingCoef;
+FuncKeysReal@ m4MaxFrictionTorqueFromSpeed;
+float maxFrictionTorqueWhenSlippingCoef;
+float m4SlipAngleSpeed;
+float m4SteerRadiusCoefFromSlipAngle;
+float m4AccelFromSlipAngle;
+float field_0x1d8;
+float m4SteerAngleWhenSlippingMax;
+FuncKeysReal@ m5SlippingAccelCurve;
+float m5SlippingAccelCurveCoef;
+uint m5LateralContactSlowDownDuration;
+FuncKeysReal@ m5SteerCoefFromSpeed;
+FuncKeysReal@ m5SmoothInputSteerDurationFromSpeed;
+float m5MaxAxialRolloverTorque;
+uint m5KeepSlidingAccelDurarion;
+uint m5KeepSteerSlowDownDurarion;
+float m5AccelSlipCoefMax;
+float waterGravity;
+float waterReboundMinHSpeed;
+float waterBumpMinSpeed;
+FuncKeysReal@ waterReboundFromSpeedRatio;
+FuncKeysReal@ waterBumpSlowDownFromSpeedRatio;
+FuncKeysReal@ waterFrictionFromSpeed;
+float waterAngularFriction;
+float waterAngularFrictionSq;
+FuncKeysReal@ modulationFromWheelCompression;
+float m6InertialMass;
+float m6MaxDiffBtwnPropulsionAndSpeed;
+FuncKeysReal@ accelCurveRearGear;
+float m6ForceEpsilon;
+float m6InertialTorqueModulationX;
+float m6InertialTorqueModulationZ;
+float m6BrakeModulationWhenSlipping;
+float m6FrictionModulationWhenSlipNBrake;
+float m6BrakeMaxRear;
+float m6BrakeMaxDynamicRear;
+FuncKeysReal@ m6RolloverLateralFromSpeedRatio;
+float m6MaxSpeed4Burnout;
+float m6MinSpeed4Burnout;
+FuncKeysReal@ m6BurnoutRadius;
+FuncKeysReal@ m6BurnoutLateralSpeed;
+float m6BurnoutLateralSpeedCoeff;
+float m6BurnoutSteerCoeff;
+float m6BurnoutSteerCoeff2;
+float m6BurnoutSteerCoeff3;
+float m6BurnoutSteerCoeff4;
+float m6BurnoutCenterForceCoeff;
+float m6BurnoutCenterForceCoeff2;
+float m6BurnoutRadiusMax;
+float m6BurnoutLateralSpeedMax;
+FuncKeysReal@ m6DonutRolloverFromSpeed;
+float m6MaxDiffBtwGroundNormal;
+float m6MaxPosAngle4Burnout;
+float m6MaxNegAngle4Burnout;
+uint m6BurnoutDuration;
+float m6BurnoutAccMod;
+float m6BurnoutFricMod;
+FuncKeysReal@ m6BurnoutRolloverFromSpeed;
+uint m6AfterBurnoutDuration;
+float m6AfterBurnoutAccMod;
+float m6BurnoutSmokeIntensity;
+float m6BurnoutSmokeVelocity;
+float m6AfterBurnoutImpulse;
+float m6BurnoutWheelAngularRotation;
+float m6BrakeSmokeIntensity;
+array<float> gearRatio;
+array<float> m6maxRPM;
+array<float> m6minRPM;
+float m6BurnoutRpmAcc;
+float m6AirRpmAcc;
+float m6AirRpmDeadening;
+array<float> rpmWantedOnGearUp;
+array<float> rpmDelta;
+array<float> rpmComputedOnGearDown;
+float m6RpmLossCoefOnGearUp;
+float m6RpmGainCoefOnGearDown;
+float m6RpmGainOnTakeOff;
+float m6RpmLossOnTakeOffFinished;
+float m6SpeedLimitPositiveForTakeOffFront;
+float m6SpeedLimitNegForTakeOffFront;
+float m6SpeedLimitPositiveForTakeOffRear;
+float m6SpeedLimitNegForTakeOffRear;
+float field_0x33c;
+float field_0x340;
+float field_0x344;
+float field_0x348;
+float field_0x34c;
+VehicleCarTuning::ShockModel shockModel;
+VehicleCarTuning::SteerModel steerModel;
+uint field_0x358;
+float field_0x35c;
+float field_0x360;
+uint airControlDuration;
+float maxAngularSpeedYAirControl;
+FuncKeysReal@ airControlZCoefFromAngularSpeed;
+FuncKeysReal@ visualSteerAngleFromSpeed;
+float vibrationPeriodSpeedCoef;
+FuncKeysReal@ brakeHeatSpeedFromFBrake;
+float field_0x384;
+float soundEngineVolume;
+float soundSkidConcreteVolume;
+float soundSkidSandVolume;
+float soundImpactVolume;
+float field_0x398;
+float field_0x39c;
+float field_0x3a0;
+float field_0x3a4;
+float field_0x3a8;
+```
 ## class VehicleCarTunings
 ``VehicleCarTunings``
 ### Methods
+```angelscript
+uint getTuningCount() const;
+uint getCurrentTuningIndex() const;
+VehicleCarTuning@const getTuningFromIndex(uint tuningIndex);
+const VehicleCarTuning@const getTuningFromIndex(uint tuningIndex) const;
+void setCurrentTuningIndex(uint tuningIndex);
+```
 ### Fields
 ## class VehicleCar::SimulationWheel::RealTimeState
 ``VehicleCar::SimulationWheel::RealTimeState``
 ### Methods
 ### Fields
+```angelscript
+const float damperAbsorbVal;
+const float damperRelativeSpeed;
+const float damperAbsorbedContact;
+const Vec3 contactRelativeLocalDistance;
+const float wheelRotationAngularSpeed;
+const bool hasGroundContact;
+const PlugSurfaceMaterialId contactMaterialId;
+const bool isSliding;
+const Vec3 relativeRotZAxis;
+const int groundContactsCount;
+const Vec3 wheelGroundContactSurfaceNormalSum;
+const float wheelRotationAngle;
+const float visualSteerAngle;
+```
 ## class VehicleCar::SimulationWheel::State
 ``VehicleCar::SimulationWheel::State``
 ### Methods
 ### Fields
+const float damperAbsorbVal;
+const float wheelRotationAngle;
+const float wheelAngle;
+const PlugSurfaceMaterialId contactMaterialId;
+const bool hasContact;
+const bool isSliding;
+const Vec3 groundContactPos;
+const bool hasLateralContact;
+const Vec3 lateralContactRelativeLocalDistance;
 ## class VehicleCar::SimulationWheel
 ``VehicleCar::SimulationWheel``
 ### Methods
 ### Fields
+```angelscript
+const bool steerable;
+const float radius;
+const Iso4 initialRestLocation;
+const Iso4 location;
+const Vec3 offsetFromVehicle;
+const VehicleCar::SimulationWheel::RealTimeState realTimeState;
+const bool hasLateralContact;
+const Vec3 lateralContactRelativeLocalDistance;
+const VehicleCar::SimulationWheel::State prevSyncWheelState;
+const VehicleCar::SimulationWheel::State syncWheelState;
+const VehicleCar::SimulationWheel::State prevAsyncWheelState;
+const VehicleCar::SimulationWheel::State asyncWheelState;
+```
 ## class VehicleCar::VehicleCarState
 ``VehicleCar::VehicleCarState``
 ### Methods
 ### Fields
+```angelscript
+const float speedForward;
+const float speedSideward;
+const float inputSteer;
+const float inputGas;
+const float inputBrake;
+const bool isTurbo;
+const float turboStrength;
+const bool burnoutActive;
+const float brakeHeat;
+const float headPosForwards;
+const float headPosSideways;
+const Iso4 worldLocation;
+const Vec3 worldSpeed;
+const float rpm;
+const bool hasAnyContact;
+const VehicleCar::GearboxState gearboxState;
+const bool hasAnyWheelContact;
+const bool hasAnyBodyContact;
+```
 ## class VehicleCar::Engine
 ``VehicleCar::Engine``
 ### Methods
+This class does not have methods.
 ### Fields
+```angelscript
+const float maxRpm;
+const float engineBrakeFeedBackCoef;
+const float engineGroundFeedBackCoef;
+const float engineFrictionCoef;
+const float idleRPM;
+const float curRPM;
+const float engineAccelerationCoef;
+const float timeUntilGearChangeIsFinished;
+const bool reverseGear;
+const int curGear;
+```
 ## class VehicleMaterial
 ``VehicleMaterial``
 ### Methods
+```angelscript
+PlugSurfaceMaterialId get_materialId() const;
+```
 ### Fields
+```angelscript
+float maxSpeedCoef;
+float accelerationCoef;
+float brakeCoef;
+float grip;
+float vibrationSpeedCoef;
+float vibrationMax;
+float field_0x38;
+float field_0x3c;
+float field_0x40;
+```
 ## class VehicleCar
 ``VehicleCar``
 ### Methods
+```angelscript
+void block();
+void unblock();
+HmsDyna@const get_hmsDyna();
+const HmsDyna@const get_hmsDyna() const;
+VehicleCarTunings@const get_carTunings();
+const VehicleCarTunings@const get_carTunings() const;
+const VehicleCarTunings@const get_carTuningsModel() const;
+uint getWheelCount() const;
+const VehicleCar::SimulationWheel@const getWheel(uint wheelIndex) const;
+uint getVehicleMaterialCount() const;
+VehicleMaterial@const getVehicleMaterial(uint vehicleMaterialIndex) const;
+```
 ### Fields
+```angelscript
+const array<uint> vehicleMaterialsRemap;
+const bool isUpdateAsync;
+const float inputGas;
+const float inputBrake;
+const float inputSteer;
+bool isLightTrailsSet;
+const bool isNetworked;
+const int quality;
+float maxLinearSpeed;
+const int gearboxState;
+const VehicleCar::VehicleCarState prevSyncVehicleState;
+const VehicleCar::VehicleCarState syncVehicleState;
+const VehicleCar::VehicleCarState asyncVehicleState;
+const VehicleCar::VehicleCarState prevAsyncVehicleState;
+const VehicleCar::Engine carEngine;
+const bool hasAnyContact;
+const bool hasAnyBodyContact;
+const bool hasAnyLateralContact;
+const uint lastHasAnyLateralContactTime;
+const bool isUnderWater;
+const bool waterForcesApplied;
+const float turningRate;
+const float turboBoostFactor;
+const uint lastTurboTypeChangeTime;
+const uint lastTurboTime;
+const VehicleCar::TurboType turboType;
+const float rouletteValue01;
+bool isFreeWheeling;
+const bool isSliding;
+const uint wheelContactAbsorbCounter;
+const VehicleCar::BurnoutState burnoutState;
+const Vec3 currentLocalSpeed;
+const Vec3 totalCentralForceAdded;
+const bool isRubberBall;
+```
 ## class TrackManiaLocalPlayer
 ``TrackManiaLocalPlayer``
 ### Methods
+```angelscript
+const string get_login() const;
+const string get_language() const;
+bool transform(const string&in vehicleId);
+void respawn();
+void giveUp();
+void triggerWaypointBlock(const GameBlock@const block);
+void scaleVehicle(const Vec3&in scale);
+void setSpawnLocRotation(const Quat&in rotation);
+void setSpawnLocPosition(const Vec3&in rotation);
+void setRespawnLocRotation(const Quat&in rotation);
+void setRespawnLocPosition(const Vec3&in rotation);
+VehicleCar@const get_vehicleCar();
+const VehicleCar@const get_vehicleCar() const;
+Vec3 getVehicleScale() const;
+Vec3 getVehicleBBoxCenter() const;
+Vec3 getVehicleBBoxHalfDiag() const;
+string getCurrentVehicleId() const;
+```
 ### Fields
+```angelscript
+const string name;
+const string description;
+const uint8 id;
+const Vec3 lightTrailsColor;
+const uint team;
+const uint prevRaceTime;
+const uint raceBestTime;
+const uint lapTime;
+const uint lapBestTime;
+const uint stuntsScore;
+const uint bestStuntsScore;
+const uint curCheckpoint;
+const float averageRank;
+const uint currentRaceRank;
+const uint currentRoundRank;
+const TrackManiaPlayer::RaceState raceState;
+const bool readyToGoNext;
+const uint tmRoundNum;
+const float offsetFromBestAtCurrentCP;
+const uint curCheckpointCount;
+const uint curLap;
+const array<TrackManiaPlayer::CheckPointTimeScore> checkpointTimeScores;
+const array<TrackManiaPlayer::CheckPointTimeScore> bestCheckpointTimeScores;
+const bool wishSpectator;
+const bool forcedSpectator;
+const uint spectatorCount;
+const TrackManiaPlayer::SpectatorMode spectatorMode;
+const uint respawnCount;
+const Iso4 spawnLoc;
+const Iso4 respawnLoc;
+const int raceTime;
+const uint raceStartTime;
+const uint lapStartTime;
+const uint minRespawns;
+const uint nbCompleted;
+const uint maxCompleted;
+const bool isCurCheckpointRespawnable;
+const uint currentTime;
+const uint curLapCheckpointCount;
+const bool raceFinished;
+const uint displaySpeed;
+const bool finishNotPassed;
+const uint countdownTime;
+```
 ## class TrackManiaPlayer::CheckPointTimeScore
 ``TrackManiaPlayer::CheckPointTimeScore``
 ### Methods
+        CheckPointTimeScore();
 ### Fields
+        uint time;
+        uint score;
 ## class TrackManiaPlayer
 ``TrackManiaPlayer``
 ### Methods
+```angelscript
+const string get_login() const;
+const string get_language() const;
+bool isLocalPlayer() const;
+Iso4 getVehicleLocation() const;
+TrackManiaLocalPlayer@const getLocalPlayer();
+const TrackManiaLocalPlayer@const getLocalPlayer() const;
+```
 ### Fields
+```angelscript
+const string name;
+const string description;
+const uint8 id;
+const Vec3 lightTrailsColor;
+const uint team;
+const uint prevRaceTime;
+const uint raceBestTime;
+const uint lapTime;
+const uint lapBestTime;
+const uint stuntsScore;
+const uint bestStuntsScore;
+const uint curCheckpoint;
+const float averageRank;
+const uint currentRaceRank;
+const uint currentRoundRank;
+const TrackManiaPlayer::RaceState raceState;
+const bool readyToGoNext;
+const uint tmRoundNum;
+const float offsetFromBestAtCurrentCP;
+const uint curCheckpointCount;
+const uint curLap;
+const array<TrackManiaPlayer::CheckPointTimeScore> checkpointTimeScores;
+const array<TrackManiaPlayer::CheckPointTimeScore> bestCheckpointTimeScores;
+const bool wishSpectator;
+const bool forcedSpectator;
+const uint spectatorCount;
+const TrackManiaPlayer::SpectatorMode spectatorMode;
+```
 ## class PickerGame
 ``PickerGame``
 ### Methods
+```angelscript
+GameBlock@ getBlock() const;
+TrackManiaPlayer@ getPlayer() const;
+```
 ### Fields
+```angelscript
+bool isPickEnabled;
+const Vec2 inputPos;
+const Vec3 pickPos;
+const Vec3 pickNormal;
+const float pickDistance;
+```
 ## class PickerCustom
 ``PickerCustom``
 ### Methods
+```angelscript
+void pick();
+GameBlock@ getBlock() const;
+TrackManiaPlayer@ getPlayer() const;
+GameCamVal getCamVal() const;
+void setCamVal(const GameCamVal&in camVal);
+```
 ### Fields
+```angelscript
+Vec2 inputPos;
+const Vec3 pickPos;
+const Vec3 pickNormal;
+const float pickDistance;
+```
 ## class TrackManiaRaceNet
 ``TrackManiaRaceNet``
 ### Methods
+```angelscript
+TrackManiaLocalPlayer@const getPlayingPlayer() const;
+bool isGameWindowFocused() const;
+bool isGameWindowMinimized() const;
+bool getIsCursorVisible() const;
+void setIsCursorVisible(bool isCursorVisible);
+Vec2 getCursorPos() const;
+void setCursorPos(const Vec2&in cursorPos);
+void setCursorPosX(float cursorPosX);
+void setCursorPosY(float cursorPosY);
+void executeParameterSet(const ParameterSet@ parameterSet);
+Vec3 getGravityForce() const;
+void setGravityForce(const Vec3&in gravityForce);
+PickerGame@ getPlayerCameraPicker() const;
+PickerCustom@ getCustomCameraPicker() const;
+void sendTunnelMessage(const WritableStream&in writeStream);
+```
 ### Fields
+```angelscript
+GameChallenge@const challenge;
+MediaTrackerClipPlayer@const inGameClipPlayer;
+MediaTrackerClipPlayer@const globalClipPlayer;
+const array<TrackManiaPlayer@const> players;
+```
 ## class TrackManiaRace
 ``TrackManiaRace``
 ### Methods
+```angelscript
+TrackManiaLocalPlayer@const getPlayingPlayer() const;
+bool isGameWindowFocused() const;
+bool isGameWindowMinimized() const;
+bool getIsCursorVisible() const;
+void setIsCursorVisible(bool isCursorVisible);
+Vec2 getCursorPos() const;
+void setCursorPos(const Vec2&in cursorPos);
+void setCursorPosX(float cursorPosX);
+void setCursorPosY(float cursorPosY);
+void executeParameterSet(const ParameterSet@ parameterSet);
+Vec3 getGravityForce() const;
+void setGravityForce(const Vec3&in gravityForce);
+PickerGame@ getPlayerCameraPicker() const;
+PickerCustom@ getCustomCameraPicker() const;
+bool isNetworkRace() const;
+TrackManiaRaceNet@ getNetworkRace() const;
+```
 ### Fields
+```angelscript
+GameChallenge@const challenge;
+MediaTrackerClipPlayer@const inGameClipPlayer;
+MediaTrackerClipPlayer@const globalClipPlayer;
+```
 ## class BindInputEvent
 ``BindInputEvent``
 ### Methods
+```angelscript
+string getBindName() const;
+bool isCancelable() const;
+bool isAnalogType() const;
+bool getEnabled() const;
+float getAnalog() const;
+```
 ### Fields
+This class does not have fields.
 ## class VehicleInputEvent
 ``VehicleInputEvent``
 ### Methods
+```angelscript
+VehicleInputEvent::InputType getInputType() const;
+bool isAnalogType() const;
+bool getEnabled() const;
+float getAnalog() const;
+void setEnabled(bool value);
+void setAnalog(float value);
+```
 ### Fields
+This class does not have fields.
 ## class PhysicalContact
 ``PhysicalContact``
 ### Methods
+```angelscript
+string getObjectContactTreeId() const;
+string getVehicleContactTreeId() const;
+PhysicalContact::ContactObjectType getContactObjectType() const;
+uint getVehicleContactPart() const;
+GameBlock@const getBlock() const;
+const TrackManiaPlayer@const getPlayer() const;
+```
 ### Fields
+```angelscript
+PlugSurfaceMaterialId materialId;
+Vec3 contactSurfaceNormal;
+Vec3 contactRelativeLocalDistance;
+Vec3 contactRelativeLocalLinearSpeed;
+Vec3 localReplacement;
+bool applyForces;
+PlugSurfaceMaterialId contactMaterialId;
+```
 ## class Console
 ``Console``
 ### Methods
+```angelscript
+void info(const string&in message) const;
+void warn(const string&in message) const;
+void error(const string&in message) const;
+```
 ### Fields
+This class does not have fields.
 ## namespace Math
 ### Functions
 ```angelscript
