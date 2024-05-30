@@ -1,5 +1,10 @@
 # Introduction
 
+TMUnlimiter API exposes only one global variable, a console.
+```angelscript
+const Console@ console;
+```
+
 # Callback list
 ## getStartBlock
 ```angelscript
@@ -402,6 +407,14 @@ int field_0x50;
 int followedGameMobilId;
 bool followAboveWater;
 ```
+## enum FuncKeysReal::Interpolation
+```angelscript
+enum Interpolation
+{
+    Linear,
+    None
+}
+```
 ## class FuncKeysReal
 ``FuncKeysReal``
 ### Methods
@@ -417,6 +430,16 @@ FuncKeysReal& opAssign(const FuncKeysReal&in other);
 ```angelscript
 FuncKeysReal::Interpolation interpolation;
 ```
+## enum TexFilter
+```angelscript
+enum TexFilter
+{
+    Point,
+    Bilinear,
+    Trilinear,
+    Anisotropic
+}
+```
 ## class PlugBitmap
 ``PlugBitmap``
 ### Methods
@@ -430,6 +453,18 @@ void setPixel(uint x, uint y, const Color&in color);
 void setDirty();
 ```
 ### Fields
+This class does not have fields.
+## enum MediaTrackerBlock::Type
+```angelscript
+enum Type
+{
+    Unsupported,
+    Image,
+    Text,
+    TransitionFade,
+    Triangles
+}
+```
 ## class MediaTrackerBlock
 ``MediaTrackerBlock``
 ### Methods
@@ -455,9 +490,11 @@ void triangles_setVertexNormal(uint vertexIndex, const Vec3&in vertexNormal);
 void triangles_setVertexColor(uint vertexIndex, const Color&in vertexColor);
 ```
 ### Fields
+This class does not have fields.
 ## class MediaTrackerTrack
 ``MediaTrackerTrack``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const string name;
@@ -466,6 +503,7 @@ const array<MediaTrackerBlock@const> blocks;
 ## class MediaTrackerClip
 ``MediaTrackerClip``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const array<MediaTrackerTrack@const> tracks;
@@ -474,6 +512,7 @@ const string name;
 ## class MediaTrackerClipGroup
 ``MediaTrackerClipGroup``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const array<MediaTrackerClip@const> clips;
@@ -499,6 +538,34 @@ float currentTime;
 string get_name() const;
 ```
 ### Fields
+This class does not have fields.
+## enum BlockSettings::SpawnPointAlterMethod
+```angelscript
+enum SpawnPointAlterMethod
+{
+    None,
+    Manual,
+    Automatic
+}
+```
+## enum BlockSettings::BlockTriggerActivationMethod
+```angelscript
+enum BlockTriggerActivationMethod
+{
+    Default,
+    Disabled,
+    TriggerManually
+}
+```
+## enum BlockSettings::RespawnCapability
+```angelscript
+enum RespawnCapability
+{
+    Default,
+    ForceIsRespawnable,
+    ForceIsNonRespawnable
+}
+```
 ## class BlockSettings
 ``BlockSettings``
 ### Methods
@@ -523,6 +590,16 @@ Vec3 getManualSpawnPointLocation() const;
 Vec3 getManualSpawnPointRotation() const;
 ```
 ### Fields
+This class does not have fields.
+## enum FlagOption
+```angelscript
+enum FlagOption
+{
+    Disable,
+    Enable,
+    NoChange
+}
+```
 ## class GameBlockState
 ``GameBlockState``
 ### Methods
@@ -538,6 +615,42 @@ bool canChangeFlags() const;
 void setFlags(FlagOption IsInvisible, FlagOption IsNonCollidable);
 ```
 ### Fields
+This class does not have fields.
+## enum CardinalDir
+```angelscript
+enum CardinalDir
+{
+    North,
+    East,
+    South,
+    West
+}
+```
+## enum BlockType
+```angelscript
+enum BlockType
+{
+    Flat,
+    Frontier,
+    Classic,
+    Road,
+    Clip,
+    Slope,
+    Pylon,
+    RectAsym
+}
+```
+## enum WaypointType
+```angelscript
+enum WaypointType
+{
+    Start,
+    Finish,
+    Checkpoint,
+    None,
+    StartFinish
+}
+```
 ## class GameBlock
 ``GameBlock``
 ### Methods
@@ -563,6 +676,7 @@ const CardinalDir direction;
 string get_name() const;
 ```
 ### Fields
+This class does not have fields.
 ## class TriggerGroup
 ``TriggerGroup``
 ### Methods
@@ -570,10 +684,11 @@ string get_name() const;
 string get_name() const;
 ```
 ### Fields
+This class does not have fields.
 ## class GameChallenge
 ``GameChallenge``
 ### Methods
-```
+```angelscript
 string get_challengeId() const;
 string get_challengeCollection() const;
 string get_challengeAuthor() const;
@@ -600,6 +715,7 @@ MediaTrackerClipGroup@const endRaceClipGroup;
 ## class HmsStateDyna
 ``HmsStateDyna``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 Quat rotation;
@@ -615,6 +731,7 @@ Vec3 notTweakedLinearSpeed;
 ## class HmsDyna
 ``HmsDyna``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 bool hasAngularVelocityLimit;
@@ -624,6 +741,64 @@ HmsStateDyna currentState;
 HmsStateDyna tempState;
 array<Vec3> replacements;
 bool hasReplacement;
+```
+## enum PlugSurfaceMaterialId
+```angelscript
+enum PlugSurfaceMaterialId
+{
+    Concrete,
+    Pavement,
+    Grass,
+    Ice,
+    Metal,
+    Sand,
+    Dirt,
+    Turbo,
+    DirtRoad,
+    Rubber,
+    SlidingRubber,
+    Test,
+    Rock,
+    Water,
+    Wood,
+    Danger,
+    Asphalt,
+    WetDirtRoad,
+    WetAsphalt,
+    WetPavement,
+    WetGrass,
+    Snow,
+    ResonantMetal,
+    GolfBall,
+    GolfWall,
+    GolfGround,
+    Turbo2,
+    Bumper,
+    NotCollidable,
+    FreeWheeling,
+    TurboRoulette
+}
+```
+## enum VehicleCarTuning::ShockModel
+```angelscript
+enum ShockModel
+{
+    Demo01,
+    Demo02,
+    Demo03
+}
+```
+## enum VehicleCarTuning::SteerModel
+```angelscript
+enum SteerModel
+{
+    Steer01,
+    Steer02,
+    Steer03,
+    Steer04,
+    Steer05,
+    Steer06
+}
 ```
 ## class VehicleCarTuning
 ``VehicleCarTuning``
@@ -869,9 +1044,11 @@ const VehicleCarTuning@const getTuningFromIndex(uint tuningIndex) const;
 void setCurrentTuningIndex(uint tuningIndex);
 ```
 ### Fields
+This class does not have fields.
 ## class VehicleCar::SimulationWheel::RealTimeState
 ``VehicleCar::SimulationWheel::RealTimeState``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const float damperAbsorbVal;
@@ -891,7 +1068,9 @@ const float visualSteerAngle;
 ## class VehicleCar::SimulationWheel::State
 ``VehicleCar::SimulationWheel::State``
 ### Methods
+This class does not have methods.
 ### Fields
+```angelscript
 const float damperAbsorbVal;
 const float wheelRotationAngle;
 const float wheelAngle;
@@ -901,9 +1080,11 @@ const bool isSliding;
 const Vec3 groundContactPos;
 const bool hasLateralContact;
 const Vec3 lateralContactRelativeLocalDistance;
+```
 ## class VehicleCar::SimulationWheel
 ``VehicleCar::SimulationWheel``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const bool steerable;
@@ -922,6 +1103,7 @@ const VehicleCar::SimulationWheel::State asyncWheelState;
 ## class VehicleCar::VehicleCarState
 ``VehicleCar::VehicleCarState``
 ### Methods
+This class does not have methods.
 ### Fields
 ```angelscript
 const float speedForward;
@@ -977,6 +1159,36 @@ float vibrationMax;
 float field_0x38;
 float field_0x3c;
 float field_0x40;
+```
+## enum VehicleCar::GearboxState
+```angelscript
+enum GearboxState
+{
+    Normal,
+    Idle,
+    TakeOffFront,
+    TakeOffRear,
+    Burnout
+}
+```
+## enum VehicleCar::BurnoutState
+```angelscript
+enum BurnoutState
+{
+    None,
+    Burnout,
+    Donut,
+    AfterBurnout
+}
+```
+## enum VehicleCar::TurboType
+```angelscript
+enum TurboType
+{
+    None,
+    Normal,
+    Roulette
+}
 ```
 ## class VehicleCar
 ``VehicleCar``
@@ -1099,13 +1311,37 @@ const uint displaySpeed;
 const bool finishNotPassed;
 const uint countdownTime;
 ```
+## enum TrackManiaPlayer::SpectatorMode
+```angelscript
+enum SpectatorMode
+{
+    Void,
+    Watcher,
+    LocalWatcher,
+    Target
+}
+```
+## enum TrackManiaPlayer::RaceState
+```angelscript
+enum RaceState
+{
+    BeforeStart,
+    Running,
+    Finished,
+    Eliminated
+}
+```
 ## class TrackManiaPlayer::CheckPointTimeScore
 ``TrackManiaPlayer::CheckPointTimeScore``
 ### Methods
-        CheckPointTimeScore();
+```angelscript
+CheckPointTimeScore();
+```
 ### Fields
-        uint time;
-        uint score;
+```angelscript
+uint time;
+uint score;
+```
 ## class TrackManiaPlayer
 ``TrackManiaPlayer``
 ### Methods
@@ -1245,6 +1481,19 @@ float getAnalog() const;
 ```
 ### Fields
 This class does not have fields.
+## enum VehicleInputEvent::InputType
+```angelscript
+enum InputType
+{
+    None,
+    Down,
+    Up,
+    Left,
+    Right,
+    Steer,
+    Gas
+}
+```
 ## class VehicleInputEvent
 ``VehicleInputEvent``
 ### Methods
@@ -1258,6 +1507,15 @@ void setAnalog(float value);
 ```
 ### Fields
 This class does not have fields.
+## enum PhysicalContact::ContactObjectType
+```angelscript
+enum ContactObjectType
+{
+    Unknown,
+    Block,
+    Player
+}
+```
 ## class PhysicalContact
 ``PhysicalContact``
 ### Methods
