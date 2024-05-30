@@ -1,8 +1,27 @@
-The track editor is a place where you can place blocks to build a track. The editor interface in TMUnlimiter has been completely redesigned compared to the editor interface found in the vanilla version of the game. This is because the old editor interface was too big and did not offer a sensible way to add new functionality.
+# Introduction
 
-<div align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/52b5045a-21a3-4ded-a788-ab1747813061"></div>
+The track editor is a place where you can place blocks to build a track. The editor interface in TMUnlimiter has been completely redesigned compared to the editor interface found in the vanilla version of the game.
+This is because the old editor interface was too big and did not offer a sensible way to add new functionality. In the new editor interface, a sidebar has been added to the left side.
+The sidebar contains *editor modules* that serve different purposes, such as handling block offset, rotation, scaling, etc.
 
-*<p align="center">The track editor interface with the labelled parts that will be described later.</p>*
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/52b5045a-21a3-4ded-a788-ab1747813061"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>The track editor interface with the labelled parts that will be described later.</i></td>
+    </tr>
+</table>
+<div align="center"></div>
+
+## Shortcuts
+There are few new shortcuts implemented in the new track editor:
+- Press ``Tab`` to toggle cursor freeze mode.
+- Hold ``Left Shift`` key before placing the block to activate the fill mode.
+- Press ``Left Shift + Tab`` (when no script module is open) to reset all your block-related settings to default.
+- Press ``Left Shift + (1 to 9)`` to open and close the editor module in order of appearance (1 is block offset, 2 is block rotation, and so on).
+
+There are a few more shortcuts that depend on the current script module visibility. They will be introduced later in each script module section.
 
 # Track editor features
 ## 1. Block Offset and Block Origin
@@ -24,9 +43,14 @@ The track editor is a place where you can place blocks to build a track. The edi
 ## 6. Block Properties
 ## 7. Block Visibility
 ## 8. Camera Settings
-<div align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/8eb43ddf-55ba-450f-a30d-717f2e59af80"></div>
-
-*<p align="center">The camera settings interface.</p>*
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/8eb43ddf-55ba-450f-a30d-717f2e59af80"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>The camera settings interface.</i></td>
+    </tr>
+</table>
 
 ## 9. Miscellaneous
 ## 10. Parameter Sets
