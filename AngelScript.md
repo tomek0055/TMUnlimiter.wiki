@@ -504,7 +504,7 @@ This class does not have methods.
 ### Fields
 ```angelscript
 const string name;
-const array<MediaTrackerBlock@const> blocks;
+const array<MediaTrackerBlock@ const> blocks;
 ```
 ## class MediaTrackerClip
 ``MediaTrackerClip``
@@ -512,7 +512,7 @@ const array<MediaTrackerBlock@const> blocks;
 This class does not have methods.
 ### Fields
 ```angelscript
-const array<MediaTrackerTrack@const> tracks;
+const array<MediaTrackerTrack@ const> tracks;
 const string name;
 ```
 ## class MediaTrackerClipGroup
@@ -521,20 +521,20 @@ const string name;
 This class does not have methods.
 ### Fields
 ```angelscript
-const array<MediaTrackerClip@const> clips;
+const array<MediaTrackerClip@ const> clips;
 ```
 ## class MediaTrackerClipPlayer
 ``MediaTrackerClipPlayer``
 ### Methods
 ```angelscript
 void stop();
-void play(const MediaTrackerClip@const clip);
+void play(const MediaTrackerClip@ const clip);
 void setPlaySpeed(float playSpeed);
 bool isPlaying() const;
 ```
 ### Fields
 ```angelscript
-const MediaTrackerClip@const clip;
+const MediaTrackerClip@ const clip;
 float currentTime;
 ```
 ## class BlockGroup
@@ -664,9 +664,9 @@ enum WaypointType
 string get_id() const property;
 string get_collection() const property;
 string get_author() const property;
-GameBlockState@const getBlockState();
-const GameBlockState@const getBlockState() const;
-const BlockSettings@const get_blockSettings() const property;
+GameBlockState@ const getBlockState();
+const GameBlockState@ const getBlockState() const;
+const BlockSettings@ const get_blockSettings() const property;
 ```
 ### Fields
 ```angelscript
@@ -704,19 +704,19 @@ string get_decorationAuthor() const property;
 string get_vehicleId() const property;
 string get_vehicleCollection() const property;
 string get_vehicleAuthor() const property;
-const BlockGroup@const getBlockGroup(const string&in blockGroupName) const;
-const ParameterSet@const getParameterSet(const string&in parameterSetName) const;
-const TriggerGroup@const getTriggerGroup(const string&in triggerGroupName) const;
+const BlockGroup@ const getBlockGroup(const string&in blockGroupName) const;
+const ParameterSet@ const getParameterSet(const string&in parameterSetName) const;
+const TriggerGroup@ const getTriggerGroup(const string&in triggerGroupName) const;
 ```
 ### Fields
 ```angelscript
-const array<GameBlock@const> blocks;
+const array<GameBlock@ const> blocks;
 const Nat3 size;
 const string name;
-MediaTrackerClip@const introClip;
-MediaTrackerClip@const globalClip;
-MediaTrackerClipGroup@const inGameClipGroup;
-MediaTrackerClipGroup@const endRaceClipGroup;
+MediaTrackerClip@ const introClip;
+MediaTrackerClip@ const globalClip;
+MediaTrackerClipGroup@ const inGameClipGroup;
+MediaTrackerClipGroup@ const endRaceClipGroup;
 ```
 ## class HmsStateDyna
 ``HmsStateDyna``
@@ -1045,8 +1045,8 @@ float field_0x3a8;
 ```angelscript
 uint getTuningCount() const;
 uint getCurrentTuningIndex() const;
-VehicleCarTuning@const getTuningFromIndex(uint tuningIndex);
-const VehicleCarTuning@const getTuningFromIndex(uint tuningIndex) const;
+VehicleCarTuning@ const getTuningFromIndex(uint tuningIndex);
+const VehicleCarTuning@ const getTuningFromIndex(uint tuningIndex) const;
 void setCurrentTuningIndex(uint tuningIndex);
 ```
 ### Fields
@@ -1202,15 +1202,15 @@ enum TurboType
 ```angelscript
 void block();
 void unblock();
-HmsDyna@const get_hmsDyna() property;
-const HmsDyna@const get_hmsDyna() const property;
-VehicleCarTunings@const get_carTunings() property;
-const VehicleCarTunings@const get_carTunings() const property;
-const VehicleCarTunings@const get_carTuningsModel() const property;
+HmsDyna@ const get_hmsDyna() property;
+const HmsDyna@ const get_hmsDyna() const property;
+VehicleCarTunings@ const get_carTunings() property;
+const VehicleCarTunings@ const get_carTunings() const property;
+const VehicleCarTunings@ const get_carTuningsModel() const property;
 uint getWheelCount() const;
-const VehicleCar::SimulationWheel@const getWheel(uint wheelIndex) const;
+const VehicleCar::SimulationWheel@ const getWheel(uint wheelIndex) const;
 uint getVehicleMaterialCount() const;
-VehicleMaterial@const getVehicleMaterial(uint vehicleMaterialIndex) const;
+VehicleMaterial@ const getVehicleMaterial(uint vehicleMaterialIndex) const;
 ```
 ### Fields
 ```angelscript
@@ -1258,14 +1258,14 @@ const string get_language() const property;
 bool transform(const string&in vehicleId);
 void respawn();
 void giveUp();
-void triggerWaypointBlock(const GameBlock@const block);
+void triggerWaypointBlock(const GameBlock@ const block);
 void scaleVehicle(const Vec3&in scale);
 void setSpawnLocRotation(const Quat&in rotation);
 void setSpawnLocPosition(const Vec3&in rotation);
 void setRespawnLocRotation(const Quat&in rotation);
 void setRespawnLocPosition(const Vec3&in rotation);
-VehicleCar@const get_vehicleCar() property;
-const VehicleCar@const get_vehicleCar() const property;
+VehicleCar@ const get_vehicleCar() property;
+const VehicleCar@ const get_vehicleCar() const property;
 Vec3 getVehicleScale() const;
 Vec3 getVehicleBBoxCenter() const;
 Vec3 getVehicleBBoxHalfDiag() const;
@@ -1356,8 +1356,8 @@ const string get_login() const property;
 const string get_language() const property;
 bool isLocalPlayer() const;
 Iso4 getVehicleLocation() const;
-TrackManiaLocalPlayer@const getLocalPlayer();
-const TrackManiaLocalPlayer@const getLocalPlayer() const;
+TrackManiaLocalPlayer@ const getLocalPlayer();
+const TrackManiaLocalPlayer@ const getLocalPlayer() const;
 ```
 ### Fields
 ```angelscript
@@ -1425,7 +1425,7 @@ const float pickDistance;
 ``TrackManiaRaceNet``
 ### Methods
 ```angelscript
-TrackManiaLocalPlayer@const getPlayingPlayer() const;
+TrackManiaLocalPlayer@ const getPlayingPlayer() const;
 bool isGameWindowFocused() const;
 bool isGameWindowMinimized() const;
 bool getIsCursorVisible() const;
@@ -1443,16 +1443,16 @@ void sendTunnelMessage(const WritableStream&in writeStream);
 ```
 ### Fields
 ```angelscript
-GameChallenge@const challenge;
-MediaTrackerClipPlayer@const inGameClipPlayer;
-MediaTrackerClipPlayer@const globalClipPlayer;
-const array<TrackManiaPlayer@const> players;
+GameChallenge@ const challenge;
+MediaTrackerClipPlayer@ const inGameClipPlayer;
+MediaTrackerClipPlayer@ const globalClipPlayer;
+const array<TrackManiaPlayer@ const> players;
 ```
 ## class TrackManiaRace
 ``TrackManiaRace``
 ### Methods
 ```angelscript
-TrackManiaLocalPlayer@const getPlayingPlayer() const;
+TrackManiaLocalPlayer@ const getPlayingPlayer() const;
 bool isGameWindowFocused() const;
 bool isGameWindowMinimized() const;
 bool getIsCursorVisible() const;
@@ -1471,9 +1471,9 @@ TrackManiaRaceNet@ getNetworkRace() const;
 ```
 ### Fields
 ```angelscript
-GameChallenge@const challenge;
-MediaTrackerClipPlayer@const inGameClipPlayer;
-MediaTrackerClipPlayer@const globalClipPlayer;
+GameChallenge@ const challenge;
+MediaTrackerClipPlayer@ const inGameClipPlayer;
+MediaTrackerClipPlayer@ const globalClipPlayer;
 ```
 ## class BindInputEvent
 ``BindInputEvent``
@@ -1530,8 +1530,8 @@ string getObjectContactTreeId() const;
 string getVehicleContactTreeId() const;
 PhysicalContact::ContactObjectType getContactObjectType() const;
 uint getVehicleContactPart() const;
-GameBlock@const getBlock() const;
-const TrackManiaPlayer@const getPlayer() const;
+GameBlock@ const getBlock() const;
+const TrackManiaPlayer@ const getPlayer() const;
 ```
 ### Fields
 ```angelscript
