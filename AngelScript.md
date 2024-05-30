@@ -450,8 +450,8 @@ enum TexFilter
 ``PlugBitmap``
 ### Methods
 ```angelscript
-TexFilter get_texFilter() const;
-void set_texFilter(TexFilter texFilter);
+TexFilter get_texFilter() const property;
+void set_texFilter(TexFilter texFilter) property;
 uint getWidth() const;
 uint getHeight() const;
 Color getPixel(uint x, uint y) const;
@@ -541,7 +541,7 @@ float currentTime;
 ``BlockGroup``
 ### Methods
 ```angelscript
-string get_name() const;
+string get_name() const property;
 ```
 ### Fields
 This class does not have fields.
@@ -661,12 +661,12 @@ enum WaypointType
 ``GameBlock``
 ### Methods
 ```angelscript
-string get_id() const;
-string get_collection() const;
-string get_author() const;
+string get_id() const property;
+string get_collection() const property;
+string get_author() const property;
 GameBlockState@const getBlockState();
 const GameBlockState@const getBlockState() const;
-const BlockSettings@const get_blockSettings() const;
+const BlockSettings@const get_blockSettings() const property;
 ```
 ### Fields
 ```angelscript
@@ -679,7 +679,7 @@ const CardinalDir direction;
 ``ParameterSet``
 ### Methods
 ```angelscript
-string get_name() const;
+string get_name() const property;
 ```
 ### Fields
 This class does not have fields.
@@ -687,7 +687,7 @@ This class does not have fields.
 ``TriggerGroup``
 ### Methods
 ```angelscript
-string get_name() const;
+string get_name() const property;
 ```
 ### Fields
 This class does not have fields.
@@ -695,15 +695,15 @@ This class does not have fields.
 ``GameChallenge``
 ### Methods
 ```angelscript
-string get_challengeId() const;
-string get_challengeCollection() const;
-string get_challengeAuthor() const;
-string get_decorationId() const;
-string get_decorationCollection() const;
-string get_decorationAuthor() const;
-string get_vehicleId() const;
-string get_vehicleCollection() const;
-string get_vehicleAuthor() const;
+string get_challengeId() const property;
+string get_challengeCollection() const property;
+string get_challengeAuthor() const property;
+string get_decorationId() const property;
+string get_decorationCollection() const property;
+string get_decorationAuthor() const property;
+string get_vehicleId() const property;
+string get_vehicleCollection() const property;
+string get_vehicleAuthor() const property;
 const BlockGroup@const getBlockGroup(const string&in blockGroupName) const;
 const ParameterSet@const getParameterSet(const string&in parameterSetName) const;
 const TriggerGroup@const getTriggerGroup(const string&in triggerGroupName) const;
@@ -810,29 +810,29 @@ enum SteerModel
 ``VehicleCarTuning``
 ### Methods
 ```angelscript
-string get_name() const;
-float get_steerSlowDownCoef() const;
-void set_steerSlowDownCoef(float steerSlowDownCoef);
-uint get_steerSlowDownFadeInDuration() const;
-void set_steerSlowDownFadeInDuration(uint steerSlowDownFadeInDuration);
-uint get_steerSlowDownFadeOutDuration() const;
-void set_steerSlowDownFadeOutDuration(uint steerSlowDownFadeOutDuration);
-float get_mass() const;
-void set_mass(float mass);
-float get_inertiaMass() const;
-void set_inertiaMass(float inertiaMass);
+string get_name() const property;
+float get_steerSlowDownCoef() const property;
+void set_steerSlowDownCoef(float steerSlowDownCoef) property;
+uint get_steerSlowDownFadeInDuration() const property;
+void set_steerSlowDownFadeInDuration(uint steerSlowDownFadeInDuration) property;
+uint get_steerSlowDownFadeOutDuration() const property;
+void set_steerSlowDownFadeOutDuration(uint steerSlowDownFadeOutDuration) property;
+float get_mass() const property;
+void set_mass(float mass) property;
+float get_inertiaMass() const property;
+void set_inertiaMass(float inertiaMass) property;
 Vec3 getInertiaHalfDiag() const;
 void setInertiaHalfDiag(const Vec3&in inertiaHalfDiag);
-float get_cmAftFore() const;
-void set_cmAftFore(float cmAftFore);
-float get_cmDownUp() const;
-void set_cmDownUp(float cmDownUp);
-float get_maxDistPerStep() const;
-void set_maxDistPerStep(float maxDistPerStep);
-PlugSurfaceMaterialId get_tireMaterial() const;
-void set_tireMaterial(PlugSurfaceMaterialId tireMaterial);
-float get_m6MaxRpm() const;
-void set_m6MaxRpm(float m6MaxRpm);
+float get_cmAftFore() const property;
+void set_cmAftFore(float cmAftFore) property;
+float get_cmDownUp() const property;
+void set_cmDownUp(float cmDownUp) property;
+float get_maxDistPerStep() const property;
+void set_maxDistPerStep(float maxDistPerStep) property;
+PlugSurfaceMaterialId get_tireMaterial() const property;
+void set_tireMaterial(PlugSurfaceMaterialId tireMaterial) property;
+float get_m6MaxRpm() const property;
+void set_m6MaxRpm(float m6MaxRpm) property;
 ```
 ### Fields
 ```angelscript
@@ -1152,7 +1152,7 @@ const int curGear;
 ``VehicleMaterial``
 ### Methods
 ```angelscript
-PlugSurfaceMaterialId get_materialId() const;
+PlugSurfaceMaterialId get_materialId() const property;
 ```
 ### Fields
 ```angelscript
@@ -1202,11 +1202,11 @@ enum TurboType
 ```angelscript
 void block();
 void unblock();
-HmsDyna@const get_hmsDyna();
-const HmsDyna@const get_hmsDyna() const;
-VehicleCarTunings@const get_carTunings();
-const VehicleCarTunings@const get_carTunings() const;
-const VehicleCarTunings@const get_carTuningsModel() const;
+HmsDyna@const get_hmsDyna() property;
+const HmsDyna@const get_hmsDyna() const property;
+VehicleCarTunings@const get_carTunings() property;
+const VehicleCarTunings@const get_carTunings() const property;
+const VehicleCarTunings@const get_carTuningsModel() const property;
 uint getWheelCount() const;
 const VehicleCar::SimulationWheel@const getWheel(uint wheelIndex) const;
 uint getVehicleMaterialCount() const;
@@ -1253,8 +1253,8 @@ const bool isRubberBall;
 ``TrackManiaLocalPlayer``
 ### Methods
 ```angelscript
-const string get_login() const;
-const string get_language() const;
+const string get_login() const property;
+const string get_language() const property;
 bool transform(const string&in vehicleId);
 void respawn();
 void giveUp();
@@ -1264,8 +1264,8 @@ void setSpawnLocRotation(const Quat&in rotation);
 void setSpawnLocPosition(const Vec3&in rotation);
 void setRespawnLocRotation(const Quat&in rotation);
 void setRespawnLocPosition(const Vec3&in rotation);
-VehicleCar@const get_vehicleCar();
-const VehicleCar@const get_vehicleCar() const;
+VehicleCar@const get_vehicleCar() property;
+const VehicleCar@const get_vehicleCar() const property;
 Vec3 getVehicleScale() const;
 Vec3 getVehicleBBoxCenter() const;
 Vec3 getVehicleBBoxHalfDiag() const;
@@ -1352,8 +1352,8 @@ uint score;
 ``TrackManiaPlayer``
 ### Methods
 ```angelscript
-const string get_login() const;
-const string get_language() const;
+const string get_login() const property;
+const string get_language() const property;
 bool isLocalPlayer() const;
 Iso4 getVehicleLocation() const;
 TrackManiaLocalPlayer@const getLocalPlayer();
