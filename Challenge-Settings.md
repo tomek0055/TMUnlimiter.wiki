@@ -16,6 +16,7 @@ This menu shows up every time you are creating a new map. You can also access it
 From now on, you can select the version of TrackMania you're targeting:
 * "Vanilla" corresponds to the official, unmodified version of the game. Some editor options will be unavailable.
 * "Unlimiter 2.0" corresponds to the newest version of Unlimiter.
+
 The option that is currently selected will be grayed out. You can change it at any point.
 
 <table align="center">
