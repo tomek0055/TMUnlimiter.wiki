@@ -4,6 +4,16 @@
 Each track created with the TMUnlimiter 2.0 track version has a built-in module called ``Core`` that can be used to implement a variety of callbacks to control the game state more precisely.
 TMUnlimiter allows the user to define any number of modules, but they can only be used to implement a limited set of callbacks.
 To load the script file into the game, you need to create a file with the ``.tmunlimiter.as`` extension. Script files can be placed in the ``Scripts`` folder in the game's user data directory.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/a194fc6b-0fb7-4348-bbbe-5b1dea124fe7"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Script user interface showing available modules with the <code>Core</code> module selected, showing basic information about the module.</i></td>
+    </tr>
+</table>
+
 There is a bug in the game that does not allow you to update the file list when trying to load a script using the in-game file browser. To solve this problem, leave the track editor and click the refresh button in the track list or replay list.
 
 TMUnlimiter API exposes only one global variable, a console.
@@ -13,70 +23,126 @@ const Console@ console;
 
 # Callback list
 ## getStartBlock
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 const GameBlock@ const getStartBlock(const GameChallenge@ challenge);
 ```
 ## onTick
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onTick(TrackManiaRace@ race);
 ```
 ## onBindInputEvent
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 bool onBindInputEvent(TrackManiaRace@ race, BindInputEvent@ inputEvent, uint eventTime);
 ```
 ## onVehicleInputEvent
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onVehicleInputEvent(TrackManiaRace@ race, VehicleInputEvent@ inputEvent, uint eventTime);
 ```
 ## onVehicleCollision
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 bool onVehicleCollision(TrackManiaRace@ race, PhysicalContact@ physicalContact);
 ```
 ## onChat
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onChat(TrackManiaRace@ race, TrackManiaPlayer@ player, const string&in message);
 ```
 ## onStart
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onStart(TrackManiaRace@ race);
 ```
 ## onCheckPoint
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onCheckPoint(TrackManiaRace@ race, GameBlock@ checkPointBlock);
 ```
 ## onLap
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onLap(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```
 ## onFinish
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onFinish(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```
 ## onTunnelDataReceived
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onTunnelDataReceived(TrackManiaRace@ race, const ReadableStream&in stream);
 ```
 ## onFrame
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
 ```angelscript
 void onFrame(TrackManiaRace@ race, GameCamVal& camVal);
 ```
 ## onTriggerGroupCondition
+> [!NOTE]
+> *Can only be applied to the ``Core`` module.*
+
+
 ```angelscript
 bool onTriggerGroupCondition(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
 ```
 ## onTriggerGroupEnter
+> [!NOTE]
+> *Can be used with **all** modules*
+
+
 ```angelscript
 void onTriggerGroupEnter(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
 ```
 ## onTriggerGroupInside
+> [!NOTE]
+> *Can be used with **all** modules*
+
+
 ```angelscript
 void onTriggerGroupInside(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
 ```
 ## onTriggerGroupLeave
+> [!NOTE]
+> *Can be used with **all** modules*
+
+
 ```angelscript
 void onTriggerGroupLeave(TrackManiaRace@ race, TriggerGroup@ triggerGroup);
 ```
 ## onParameterSetCall
+> [!NOTE]
+> *Can be used with **all** modules*
+
+
 ```angelscript
 void onParameterSetCall(TrackManiaRace@ race);
 ```
