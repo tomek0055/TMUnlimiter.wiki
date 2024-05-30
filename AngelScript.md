@@ -1,5 +1,11 @@
 # Introduction
 
+[AngelScript](https://www.angelcode.com/angelscript/) is a scripting language used in TMUnlimiter to create custom behaviour that cannot be achieved using the built-in editor functionality or by parameter sets.
+Each track created with the TMUnlimiter 2.0 track version has a built-in module called ``Core`` that can be used to implement a variety of callbacks to control the game state more precisely.
+TMUnlimiter allows the user to define any number of modules, but they can only be used to implement a limited set of callbacks.
+To load the script file into the game, you need to create a file with the ``.tmunlimiter.as`` extension. Script files can be placed in the ``Scripts`` folder in the game's user data directory.
+There is a bug in the game that does not allow you to update the file list when trying to load a script using the in-game file browser. To solve this problem, leave the track editor and click the refresh button in the track list or replay list.
+
 TMUnlimiter API exposes only one global variable, a console.
 ```angelscript
 const Console@ console;
