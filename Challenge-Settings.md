@@ -53,14 +53,14 @@ Here you can adjust:
 
 Other settings worth checking. These apply only to United maps:
 
-* Decoration Environment - environment where the decoration around the map is taken from. If different than the original, its position may need to be adjusted.
-* Decoration Visibility - Everything (like vanilla), Sky (the skybox), Background (the mesh around the map excluding the skybox) or Nothing (void).
-* Decoration Size - also known as the map base. Selects between all available decorations from one environment.
-* Vehicle - vehicle of the map. ⚠️ Vehicle names are different from the environment names.
+* **Decoration Environment** - environment where the decoration around the map is taken from. If different than the original, its position may need to be adjusted.
+* **Decoration Visibility** - Everything (like vanilla), Sky (the skybox), Background (the mesh around the map excluding the skybox) or Nothing (void).
+* **Decoration Size** - also known as the map base. Selects between all available decorations from one environment.
+* **Vehicle** - vehicle of the map. ⚠️ Vehicle names are different from the environment names.
 
 Also here:
 
-* Map Size = Decoration Size - clicking it will change the 3 numbers in the Map Size to match the decoration exactly.
-* Disable Pylons - if the environment has automatically created pylons (like on Snow or Desert), enabling this will disable them.
-* Convert Media Clips - converts old TMUnlimiter MediaTracker clips into a new format for tracks that aren’t automatically converted.
-* Remove Track Base - removes the ground-level ground or sea blocks automatically.
+* **Map Size = Decoration Size** - clicking it will change the 3 numbers in the Map Size to match the decoration exactly.
+* **Disable Pylons** - if the environment has automatically created pylons (like on Snow or Desert), enabling this will disable them.
+* **Convert Media Clips** - converts old TMUnlimiter MediaTracker clips into a new format for tracks that aren’t automatically converted.
+* **Remove Track Base** - removes the ground-level ground or sea blocks automatically.
