@@ -37,11 +37,24 @@ There are a few more shortcuts that depend on the current script module visibili
 </table>
 
 ## 2. Block Rotation
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/e40cd423-8892-4e34-9113-7e9c2dba951e)
+
 ## 3. Block Scale
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/ab6885b1-0c8e-4a5d-8662-1016407e8eb1)
+
 ## 4. Block Motion
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/176cb10a-3cae-447e-9ed2-5a992f13993a)
+
 ## 5. Block Variation
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/3b144af0-122c-4013-a63a-3eb8f9805ea1)
+
 ## 6. Block Properties
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/b56b7168-ecf2-4b93-a80b-8101cfe64ad4)
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/c48febe1-b894-4332-a0a4-a4d2ad424ad4)
+
 ## 7. Block Visibility
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/dcbf692b-bbad-455b-86f2-9c34303a3ff6)
+
 ## 8. Camera Settings
 <table align="center">
     <tr>
