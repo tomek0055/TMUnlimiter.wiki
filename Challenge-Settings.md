@@ -45,7 +45,7 @@ If you have an older map (vanilla or pre-2.0 Unlimiter) where you want to use 2.
 > * All Unlimiter exclusive tweaks (such as decoration modifications) will be deleted.
 
 > [!WARNING]
-> Converting the map from the older version of the Unlimiter to the latest version is a lossy process. This means that:
+> Converting the map **from older versions of Unlimiter** to the latest version is a lossy process. This means that:
 > * The block rotation is different and their conversion is prone to inaccuracies that break routes based on the engine's deterministic behaviour.
 > * Results of block scaling are different (zero/negative scaling or scaling a block with locally rotated collision).
 > * Legacy specific features of the Unlimiter such as block inversion, legacy scripting and terrain-like blocks do not exist in modern versions of the Unlimiter (>2.0) and are ignored during the conversion process.
