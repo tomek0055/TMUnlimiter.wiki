@@ -61,6 +61,10 @@ After placing the pillar, you might want to be able to remove only a part of it.
     </tr>
 </table>
 
+## Example: Placing blocks outside of map area
+
+(TODO)
+
 # Empty Variants
 
 Clicking "Force empty variant" in the variation will present a different image entirely.
