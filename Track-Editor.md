@@ -58,7 +58,7 @@ There are a few more shortcuts that depend on the current script module visibili
 ## 8. Camera Settings
 <table align="center">
     <tr>
-        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/2242434/8eb43ddf-55ba-450f-a30d-717f2e59af80"></td>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/fb489d52-595a-484f-b38c-9c60445d0ac0"></td>
     </tr>
     <tr>
         <td align="center"><i>The camera settings interface.</i></td>
@@ -66,20 +66,37 @@ There are a few more shortcuts that depend on the current script module visibili
 </table>
 
 ## 9. Miscellaneous
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6fc71e70-1daa-42ab-b0ad-5d10706eb289)
+
 ## 10. Parameter Sets
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/59ae9e37-8904-4caa-954a-f3b08ad91e4d)
+
 ## 11. Scripts
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/744ec118-ba37-4bc9-9257-63228ce4f2b6)
+
 ## 12. Block Groups
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/73e5c02c-17cc-46a5-a91a-fbae39ee1f44)
+
 ## 13. Trigger Groups
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/d5e77762-fcc8-4056-baea-39b338070afb)
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6078540a-317e-4f18-81fa-9e52a80fecc5)
+
 ## 14. Donation Button
 This button allows you to donate money to the author of TMUnlimiter.
+
 ## 15. Embed Block
 This button allows you to embed a custom block into a track. This button appears when the user selects a custom block or a block already embedded in the track. Native blocks (such as united blocks or add-on blocks) cannot be embedded into a track. Custom blocks can only be embedded into tracks created with the TMUnlimiter 2.0 track version, otherwise the button will not appear.
+
 ## 16. Hierarchy Pager
 The hierarchy pager appears when the current hierarchy (the level you are on) has more than 9 entries. There is no limit to the number of pages you can have.
+
 ## 17. Track Information
 Basic information about the track currently being edited, from top to bottom: Track name, author login, author time and track weight.
 
 # Other track editor features
 ## 1. Fill mode
 ## 2. Trigger block
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/94ce3d84-8b98-4cf6-95c4-21ed1c69074a)
+
 ## 3. Clip block
+![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/c7533857-b7dc-4c84-80c6-d78ed08df121)
