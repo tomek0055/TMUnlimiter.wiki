@@ -35,7 +35,7 @@ Most blocks in the game have some **variants**. Variants define individual shape
     </tr>
 </table>
 
-Some blocks are more complicated and feature pillars. Pillars are bottom parts of blocks that automatically connect themselves to ground, such as pipes or inflatables on Stadium.
+Some blocks are more complicated and feature pillars. Pillars are bottom parts of blocks that automatically connect themselves to the ground, such as pipes or inflatables on Stadium.
 
 <table align="center">
     <tr>
@@ -50,7 +50,64 @@ You can also use the Semi-Automatic modes on pillars with the Pillar Type option
 
 To use a Manual mode with the pillar, you have to switch to Manual mode in Type selection, then enable "Use block pillar". You will be able to choose between pillar's variants & variations.
 
-# Empty variants
+After placing the pillar, you might want to be able to remove only a part of it. In order to do that, go to the Miscellaneous menu represented by a wrench icon (or press `Shift + 4` in Vanilla mode / `Shift + 9` in Unlimiter 2.0 mode), then enable "Slice mode". Then click on a pillar to remove it like you would normally do - this will delete only the selected part instead of the entire block.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/95df3881-87bb-4ab2-90f8-0d04a77eeb0f"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Slice mode in the menu.</i></td>
+    </tr>
+</table>
+
+# Empty Variants
+
+Clicking "Force empty variant" in the variation will present a different image entirely.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/057bb0b9-fb57-40dc-9cf4-e691c2ef4c19"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>A result of forcing an empty variant.</i></td>
+    </tr>
+</table>
+
+Every block has its empty variant - this is a valid variant like every other one, but not included in the manual selection - because it doesn't have any visible mesh whatsoever. Having an invisible block doesn't sound helpful, but it can be used for a variety of things. This includes removing clips, removing the ground in a vanilla-compatible way, or the following:
+
+## Example: Blue Ground without Roof
+
+This is very simple: in 2.0, you can place a blue ground without any visible roof. In order to do this, pick the block 8-8-1 in the Stadium folder, enable the "Force empty variant" switch & place the block anywhere above the ground you want to turn blue. The no-mobil block will be invisible in gameplay, leaving you with only ground.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/38bdafc9-03af-4187-a1ec-a57bdd1c8ee3"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Blue ground with an invisible block.</i></td>
+    </tr>
+</table>
+
+> [!WARNING]
+> Empty variants might turn invisible right after placing. In order to see them again (because you might want to see where they are, or to be able to delete them), find the icon below in the sidebar (or alternatively, `Shift + 2` in Vanilla mode / `Shift + 7` in Unlimiter 2.0 mode).
+>
+> ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6598ff9b-5dcf-40f3-89fc-111d48253696)
+>
+> Once you're in the "Block Visibility" menu, enable the "Include blocks without a mobil" switch.
+
+# Global Placing Options
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/66996b1a-c3d0-4bc7-9a2c-503807cda139"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Placing options in the Miscellaneous menu.</i></td>
+    </tr>
+</table>
+
+Here are some globally applied options which might speed up your workflow.
 
 (TODO)
 
