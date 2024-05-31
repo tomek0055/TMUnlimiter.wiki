@@ -9,11 +9,11 @@
     </tr>
 </table>
 
-This menu shows up every time you are creating a new map. You can also access it like you would change mood - by holding `Ctrl` while pressing the Edit button in the track selection menu - to edit map settings on an already created map.
+This menu shows up every time you are creating a new map. You can also access it like you would change mood - by holding `Ctrl` while clicking on the track name in the track selection menu - to edit map settings on an already created map.
 
 # Version Select
 
-From now on, you can select the version of TrackMania you're targeting:
+From now on, when starting or editing a 2.0 map, you can select the version of TrackMania you're targeting:
 * "Vanilla" corresponds to the official, unmodified version of the game. Some editor options will be unavailable.
 * "Unlimiter 2.0" corresponds to the newest version of Unlimiter.
 
@@ -22,8 +22,22 @@ The option that is currently selected will be grayed out. You can change it at a
 > [!WARNING]
 > Tracks that are in the "Unlimiter 2.0" mode will NOT be able to be opened in any other game versions (including vanilla)!
 
+If you have an older map (vanilla or pre-2.0 Unlimiter) where you want to use 2.0 features, you can convert it in this menu. The menu will change accordingly, as seen in the screenshots.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/e603361e-3ff8-4082-8e48-6e66ca264754"></td>
+    </tr>
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/1515ea34-b6cd-4e24-93df-63b795402a9f"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Version select bars when opening a vanilla map (above) and an older Unlimiter map (below).</i></td>
+    </tr>
+</table>
+
 > [!WARNING]
-> Converting the map to the vanilla version of the game is a lossy process. This means that:
+> Converting the map **to vanilla** version of the game is a lossy process. This means that:
 > * Any block placed outside the building area will be deleted (even those that can legally be placed there).
 > * Any properties exclusive to the Unlimiter version (offset, rotation, scale, etc.) will be removed.
 > * All custom blocks and exclusive blocks in the Unlimiter version will be deleted from the map.
