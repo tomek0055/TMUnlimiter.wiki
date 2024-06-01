@@ -148,6 +148,40 @@ Here are some globally applied options which might speed up your workflow.
         <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/c7533857-b7dc-4c84-80c6-d78ed08df121"></td>
     </tr>
     <tr>
-        <td align="center"><i>Clip blocks.</i></td>
+        <td align="center"><i>Clips in the folder.</i></td>
     </tr>
 </table>
+
+Clips in TrackMania are internally represented by clip blocks. The Unlimiter clip item available in a separate folder (2 for vanilla mode, 9 for Unlimiter 2.0) is a way to place these clip blocks to your liking. You won't be able to create individual clips (because this is simply not how the original game is programmed, but this will give you some control over which blocks have connectors & which don't.
+
+An example situation is shown below. One click of the clip item in this situation will add clips to both boost blocks, even though you didn't place the block twice. This is because you're really placing a clip *block* in this area; then the TrackMania editor does the background calculations, and puts the clips where it thinks they should be.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/47f77dcd-82b1-4b5d-a731-04552c8ba833"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>The before-and-after of placing a clip item.</i></td>
+    </tr>
+</table>
+
+## Example: A Double-Clip
+
+Let's combine different techniques from this tutorial to create a double-clip block.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/682e5a4c-dcdd-4dca-9471-ae778e7ca09d"/></td>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/499d53cc-fd70-4aff-94de-ffa022986106"/></td>
+    </tr>
+    <tr>
+        <td align="center"><i>A double-clip.</i></td>
+        <td align="center"><i>The in-editor view.</i></td>
+    </tr>
+</table>
+
+To create this, you need to do the following:
+1. Choose any road block with a clip on the sides, for example a boost block.
+2. Put the block you chose as an empty-variant block and add a clip to the right side of it.
+3. Put another empty-variant block where you put the clip last time, and instead add a clip to the left side of it.
+4. You should have a construction like in the image to the right.
