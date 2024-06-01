@@ -49,7 +49,7 @@ There are a few more shortcuts that depend on the current script module visibili
 > [!NOTE]
 > More information about this menu is available here:
 >
-> *[Tutorial: Building in Vanilla with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-in-Vanilla-with-Variations-&-Clips)*
+> *[Tutorial: Building with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips)*
 
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/3b144af0-122c-4013-a63a-3eb8f9805ea1)
 
@@ -104,4 +104,9 @@ Basic information about the track currently being edited, from top to bottom: Tr
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/94ce3d84-8b98-4cf6-95c4-21ed1c69074a)
 
 ## 3. Clip block
+> [!NOTE]
+> More information about this menu is available here:
+>
+> *[Tutorial: Building with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips)*
+
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/c7533857-b7dc-4c84-80c6-d78ed08df121)
