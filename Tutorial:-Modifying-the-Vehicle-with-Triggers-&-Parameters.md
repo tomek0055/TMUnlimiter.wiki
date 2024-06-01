@@ -29,7 +29,7 @@ In the first example we will scale the car up 2 times when it crosses the trigge
     </tr>
 </table>
 
-2\. Prepare the ingredients. First, you need a parameter set, which is just a group of parameters that will be triggered when you cross over the block. First create a new parameter set, then click on it and add a new parameter: Scale with a value of 2. This should be the first parameter in the list that pops up.
+2\. Prepare the ingredients. First, you need a parameter set, which is just a group of parameters that will be triggered when you cross over the block. Create a new parameter set, then click on it and add a new parameter: Scale with a value of 2. This should be the first one in the list that pops up.
 <table align="center">
     <tr>
         <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/488ea75e-00f2-4b62-94e4-59dc2adb26bc"></td>
