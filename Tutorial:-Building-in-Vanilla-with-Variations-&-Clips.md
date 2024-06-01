@@ -1,6 +1,6 @@
 # Understanding Variations
 
-Variation menu is an important element of track building, as it allows you to have full control over every aspect of block placing. For the easiest example of this, let's switch the type of placing to Semi-Automatic and observe how the editor reacts.
+Variation menu (accessible with the 4-shape icon, `Shift + 1` in Vanilla mode / `Shift + 5` in Unlimiter 2.0 mode) is an important element of track building, as it allows you to have full control over every aspect of block placing. For the easiest example of this, let's switch the type of placing to Semi-Automatic and observe how the editor reacts.
 
 <table align="center">
     <tr>
@@ -63,7 +63,18 @@ After placing the pillar, you might want to be able to remove only a part of it.
 
 ## Example: Placing blocks outside of map area
 
-(TODO)
+Some blocks can be placed outside of the standard map base, and up to 255 blocks in any direction. You can do this with any block that does not have any air variants, isn't a pillar & isn't placeable on a pillar. You can quickly check if a block has air variants by going to the Manual (Air) mode - the Variations need to be "None" for this to work.
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/45095cdf-b110-4701-a5e2-8c66f209df18"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Dirt placed outside of the map.</i></td>
+    </tr>
+</table>
+
+This was one of the first United blockmixing techniques, now reintroduced in 2.0. Of course, if you're creating an Unlimiter 2.0 map and not a vanilla one, you can instead increase the map size, even beyond 255 blocks.
 
 # Empty Variants
 
@@ -113,8 +124,30 @@ This is very simple: in 2.0, you can place a blue ground without any visible roo
 
 Here are some globally applied options which might speed up your workflow.
 
-(TODO)
+**Road joining** will make roads connect to each other via clips - for example, a corner piece will connect to a straight piece when enabled, and won't when disabled. There are two options for enabling it: "compatible connectors", which means only the roads with the same clips get connected, and "all connectors", which means roads will connect to each other no matter the clip.
+
+**Update road blocks during removal** has a similar effect, but for deleting blocks. Disabling this option will not change the variant of the existing road no matter what (which is shown on the screenshot below).
+
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/7c7800da-889e-470e-a129-ccfdefa90675"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Effect of removing a middle part of the road: "Update road..." enabled (above) and disabled (below).</i></td>
+    </tr>
+</table>
+
+**Automatic block connectors** means clips. Enabling this option will add block clips anywhere they would be normally added in vanilla, while disabling it will not create clips altogether. This doesn't mean that any block connections won't be made anymore (use the road joining options for this), it just stops free clip generation. 
+
+**Automatic block direction randomization** is self-explanatory - it allows or stops direction randomization of certain blocks. Such behaviour is very rare in practice - it can be found most noticeably on cacti & rocks on Desert.
 
 # Clips
 
-(TODO)
+<table align="center">
+    <tr>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/c7533857-b7dc-4c84-80c6-d78ed08df121"></td>
+    </tr>
+    <tr>
+        <td align="center"><i>Clip blocks.</i></td>
+    </tr>
+</table>
