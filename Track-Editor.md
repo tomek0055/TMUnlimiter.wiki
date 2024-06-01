@@ -46,6 +46,11 @@ There are a few more shortcuts that depend on the current script module visibili
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/176cb10a-3cae-447e-9ed2-5a992f13993a)
 
 ## 5. Block Variation
+> [!NOTE]
+> More information about this menu is available here:
+>
+> *[Tutorial: Building in Vanilla with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-in-Vanilla-with-Variations-&-Clips)*
+
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/3b144af0-122c-4013-a63a-3eb8f9805ea1)
 
 ## 6. Block Properties
