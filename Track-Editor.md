@@ -49,7 +49,7 @@ There are a few more shortcuts that depend on the current script module visibili
 > [!NOTE]
 > More information about this menu is available here:
 >
-> *[Tutorial: Building with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips)*
+> *[Tutorial: Building with Variations & Clips → Understanding Variations](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips#understanding-variations)*
 
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/3b144af0-122c-4013-a63a-3eb8f9805ea1)
 
@@ -74,6 +74,11 @@ There are a few more shortcuts that depend on the current script module visibili
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6fc71e70-1daa-42ab-b0ad-5d10706eb289)
 
 ## 10. Parameter Sets
+> [!NOTE]
+> More information about this menu is available here:
+>
+> *[Tutorial: Modifying the Vehicle with Triggers & Parameters](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Modifying-the-Vehicle-with-Triggers-&-Parameters)*
+
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/59ae9e37-8904-4caa-954a-f3b08ad91e4d)
 
 ## 11. Scripts
@@ -83,6 +88,11 @@ There are a few more shortcuts that depend on the current script module visibili
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/73e5c02c-17cc-46a5-a91a-fbae39ee1f44)
 
 ## 13. Trigger Groups
+> [!NOTE]
+> More information about this menu is available here:
+>
+> *[Tutorial: Modifying the Vehicle with Triggers & Parameters](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Modifying-the-Vehicle-with-Triggers-&-Parameters)*
+
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/d5e77762-fcc8-4056-baea-39b338070afb)
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6078540a-317e-4f18-81fa-9e52a80fecc5)
 
@@ -101,12 +111,17 @@ Basic information about the track currently being edited, from top to bottom: Tr
 # Other track editor features
 ## 1. Fill mode
 ## 2. Trigger block
+> [!NOTE]
+> More information about this block is available here:
+>
+> *[Tutorial: Modifying the Vehicle with Triggers & Parameters](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Modifying-the-Vehicle-with-Triggers-&-Parameters)*
+
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/94ce3d84-8b98-4cf6-95c4-21ed1c69074a)
 
 ## 3. Clip block
 > [!NOTE]
-> More information about this menu is available here:
+> More information about this block is available here:
 >
-> *[Tutorial: Building with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips)*
+> *[Tutorial: Building with Variations & Clips → Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips#clips)*
 
 ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/c7533857-b7dc-4c84-80c6-d78ed08df121)
