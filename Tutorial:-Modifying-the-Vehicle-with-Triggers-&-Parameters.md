@@ -49,7 +49,7 @@ In the first example we will scale the car up 2 times when it crosses the trigge
     </tr>
 </table>
 
-4\. Use a shortcut `Ctrl + Shift + click on trigger` - you need to click on the trigger block you've placed in step 1. An "Existing Block Properties" menu should appear - choose "Add trigger to trigger group" and navigate to the group you've created in step 3. Also remember to click Select to confirm here! The group should be added to the block as in the screenshot below.
+4\. Use a shortcut `Left Ctrl + Left Shift + click on trigger` - you need to click on the trigger block you've placed in step 1. An "Existing Block Properties" menu should appear - choose "Add trigger to trigger group" and navigate to the group you've created in step 3. Also remember to click Select to confirm here! The group should be added to the block as in the screenshot below.
 
 > [!NOTE]
 > To skip needing to click Select every time, you can hold `Left Shift` when picking the list item.
