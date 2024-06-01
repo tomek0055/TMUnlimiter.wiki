@@ -61,7 +61,7 @@ After placing the pillar, you might want to be able to remove only a part of it.
     </tr>
 </table>
 
-## Example: Placing blocks outside of map area
+## Example: Placing Blocks Outside of Map Area
 
 Some blocks can be placed outside of the standard map base, and up to 255 blocks in any direction. You can do this with any block that does not have any air variants, isn't a pillar & isn't placeable on a pillar. You can quickly check if a block has air variants by going to the Manual (Air) mode - the Variations need to be "None" for this to work.
 
