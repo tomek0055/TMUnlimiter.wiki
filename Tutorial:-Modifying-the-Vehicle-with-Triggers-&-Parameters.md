@@ -1,3 +1,5 @@
+# Introduction
+
 Triggers are a new addition to Unlimiter, although they work sort-of similar to MediaTracker clips from 1.3. The new advantage is that triggers benefit from all editor features: they can be freely moved, resized, and scaled. They can be found in the last folder, together with clips, and can be seen with a lightning bolt icon.
 
 Let's use triggers to modify some vehicle parameters on this example track.
@@ -10,6 +12,8 @@ Let's use triggers to modify some vehicle parameters on this example track.
         <td align="center"><i>Example track preview.</i></td>
     </tr>
 </table>
+
+# Examples
 
 ## Example: Making the Car Big
 
