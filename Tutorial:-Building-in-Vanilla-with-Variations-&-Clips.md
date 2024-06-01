@@ -152,7 +152,7 @@ Here are some globally applied options which might speed up your workflow.
     </tr>
 </table>
 
-Clips in TrackMania are internally represented by clip blocks. The Unlimiter clip item available in a separate folder (2 for vanilla mode, 9 for Unlimiter 2.0) is a way to place these clip blocks to your liking. You won't be able to create individual clips (because this is simply not how the original game is programmed, but this will give you some control over which blocks have connectors & which don't.
+Clips in TrackMania are internally represented by clip blocks. The Unlimiter clip item available in a separate folder (2 for vanilla mode, 9 for Unlimiter 2.0) is a way to place these clip blocks to your liking. You won't be able to create individual clips (because this is simply not how the original game is programmed), but this will give you some control over which blocks have connectors & which don't.
 
 An example situation is shown below. One click of the clip item in this situation will add clips to both boost blocks, even though you didn't place the block twice. This is because you're really placing a clip *block* in this area; then the TrackMania editor does the background calculations, and puts the clips where it thinks they should be.
 
