@@ -24,7 +24,7 @@ You can have even more granular control by enabling the manual modes, which also
     </tr>
 </table>
 
-Most blocks in the game have some **variants**. Variants define individual shapes of the block - in case of road, a dead end, a straight, a 1x1 curve & intersections. Roads will generally have 12 variants - 6 ground & 6 air. (You can check them out on a screenshot below.) Meanwhile, **variations** define minor alterations of a block, such as the arrangement of bumps or tiny objects on the mesh. The dirt road will look slightly different depending on the variation, but its shape will be mostly the same.
+Most blocks in the game have some **variants**. Variants define individual shapes of the block - in case of road: a dead end, a straight, a 1x1 curve & intersections. Roads will generally have 12 variants - 6 ground & 6 air. (You can check them out on a screenshot below.) Meanwhile, **variations** define minor alterations of a block, such as the arrangement of bumps or tiny objects on the mesh. The dirt road will look slightly different depending on the variation, but its shape will be mostly the same.
 
 <table align="center">
     <tr>
@@ -63,7 +63,7 @@ After placing the pillar, you might want to be able to remove only a part of it.
 
 ## Example: Placing Blocks Outside of Map Area
 
-Some blocks can be placed outside of the standard map base, and up to 255 blocks in any direction. You can do this with any block that does not have any air variants, isn't a pillar & isn't placeable on a pillar. You can quickly check if a block has air variants by going to the Manual (Air) mode - the Variations need to be "None" for this to work.
+Some blocks can be placed outside of the standard map base, and up to 255 blocks in any direction. You can do this with any block that does not have any air variants, isn't a pillar or terrain & isn't placeable on a pillar. You can quickly check if a block has air variants by going to the Manual (Air) mode - the Variations need to be "None" for this to work.
 
 <table align="center">
     <tr>
@@ -89,7 +89,7 @@ Clicking "Force empty variant" in the variation menu will present a different im
     </tr>
 </table>
 
-Every block has its empty variant - this is a valid variant like every other one, but not included in the manual selection - because it doesn't have any visible mesh whatsoever. Having an invisible block doesn't sound helpful, but it can be used for a variety of things. This includes removing clips, removing the ground in a vanilla-compatible way, or the following:
+Every block has its empty variant; a valid variant like every other one, but not included in the manual selection, as it doesn't have any visible mesh whatsoever. Having an invisible block doesn't sound helpful, but it can be used for a variety of things. This includes removing clips, removing the ground in a vanilla-compatible way, or the following:
 
 ## Example: Blue Ground without Roof
 
@@ -152,7 +152,7 @@ Here are some globally applied options which might speed up your workflow.
     </tr>
 </table>
 
-Clips in TrackMania are internally represented by clip blocks. The Unlimiter clip item available in a separate folder (2 for vanilla mode, 9 for Unlimiter 2.0) is a way to place these clip blocks to your liking. You won't be able to create individual clips (because this is simply not how the original game is programmed), but this will give you some control over which blocks have connectors & which don't.
+Clips in TrackMania are internally represented by clip blocks. The Unlimiter clip item available in a separate folder (2 for vanilla mode or in Nations, 9 for United) is a way to place these clip blocks to your liking. You won't be able to create individual clips (because this is simply not how the original game is programmed), but this will give you some control over which blocks have connectors & which don't.
 
 An example situation is shown below. One click of the clip item in this situation will add clips to both boost blocks, even though you didn't place the block twice. This is because you're really placing a clip *block* in this area; then the TrackMania editor does the background calculations, and puts the clips where it thinks they should be.
 
