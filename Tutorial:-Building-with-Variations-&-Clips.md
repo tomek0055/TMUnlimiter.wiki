@@ -78,7 +78,7 @@ This was one of the first United blockmixing techniques, now reintroduced in 2.0
 
 # Empty Variants
 
-Clicking "Force empty variant" in the variation will present a different image entirely.
+Clicking "Force empty variant" in the variation menu will present a different image entirely.
 
 <table align="center">
     <tr>
