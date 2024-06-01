@@ -1,6 +1,6 @@
 # Understanding Variations
 
-Variation menu (accessible with the 4-shape icon, `Shift + 1` in Vanilla mode / `Shift + 5` in Unlimiter 2.0 mode) is an important element of track building, as it allows you to have full control over every aspect of block placing. For the easiest example of this, let's switch the type of placing to Semi-Automatic and observe how the editor reacts.
+Variation menu (accessible with the 4-shape icon, `LShift + 1` in Vanilla mode / `LShift + 5` in Unlimiter 2.0 mode) is an important element of track building, as it allows you to have full control over every aspect of block placing. For the easiest example of this, let's switch the type of placing to Semi-Automatic and observe how the editor reacts.
 
 <table align="center">
     <tr>
@@ -50,7 +50,7 @@ You can also use the Semi-Automatic modes on pillars with the Pillar Type option
 
 To use a Manual mode with the pillar, you have to switch to Manual mode in Type selection, then enable "Use block pillar". You will be able to choose between pillar's variants & variations.
 
-After placing the pillar, you might want to be able to remove only a part of it. In order to do that, go to the Miscellaneous menu represented by a wrench icon (or press `Shift + 4` in Vanilla mode / `Shift + 9` in Unlimiter 2.0 mode), then enable "Slice mode". Then click on a pillar to remove it like you would normally do - this will delete only the selected part instead of the entire block.
+After placing the pillar, you might want to be able to remove only a part of it. In order to do that, go to the Miscellaneous menu represented by a wrench icon (or press `LShift + 4` in Vanilla mode / `LShift + 9` in Unlimiter 2.0 mode), then enable "Slice mode". Then click on a pillar to remove it like you would normally do - this will delete only the selected part instead of the entire block.
 
 <table align="center">
     <tr>
@@ -105,7 +105,7 @@ This is very simple: in 2.0, you can place a blue ground without any visible roo
 </table>
 
 > [!WARNING]
-> Empty variants might turn invisible right after placing. In order to see them again (because you might want to see where they are, or to be able to delete them), find the icon below in the sidebar (or alternatively, `Shift + 2` in Vanilla mode / `Shift + 7` in Unlimiter 2.0 mode).
+> Empty variants might turn invisible right after placing. In order to see them again (because you might want to see where they are, or to be able to delete them), find the icon below in the sidebar (or alternatively, `LShift + 2` in Vanilla mode / `LShift + 7` in Unlimiter 2.0 mode).
 >
 > ![image](https://github.com/tomek0055/TMUnlimiter/assets/109384329/6598ff9b-5dcf-40f3-89fc-111d48253696)
 >
