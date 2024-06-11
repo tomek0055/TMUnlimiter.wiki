@@ -136,3 +136,22 @@ There are two things that happen differently here. First of all, although the di
 
 > [!NOTE]
 > "Blue ground" is a modifier. It still works on the same column rules, but instead it's an on-off switch that affects every grass block in the column. That means it can change already put grass blocks retrospectively.
+
+# Unlimiter 2.0 Terraforming Features
+
+Unlimiter 2.0 does not use vanilla terrain placing for several reasons:
+* The column rules described above do not work well with vanilla terraforming, leading to frequent bugs or crashes.
+* Vanilla terraforming does not work in air, only ground level.
+* Terrain made before TM2 does not let you create some hill shapes, connecting adjacent hills automatically instead of only when dragged.
+* Manual variants cannot be implemented in the same way as terraforming, leading to awkward and unintuitive behaviour, particularly when opening the track back in vanilla (compatibility issues, mismatches & crashes in the worst case).
+
+[TODO]
+
+# Terrain Placing Options
+
+> [!NOTE]
+> Other than the features described here, you can use all of the options described in the tutorial about variants:
+>
+> *[Tutorial: Building with Variations & Clips](https://github.com/tomek0055/TMUnlimiter/wiki/Tutorial:-Building-with-Variations-&-Clips)*
+
+[TODO]
