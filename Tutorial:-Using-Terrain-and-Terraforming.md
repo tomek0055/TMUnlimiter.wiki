@@ -130,6 +130,9 @@ There are two things that happen differently here. First of all, although the di
         <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/e760ddc2-175d-4246-b03d-0326eff39b60"></td>
     </tr>
     <tr>
-        <td align="center"><i>Flickering from putting cacti on a flat dirt block, but when the column of that block is set to blue ground.</i></td>
+        <td align="center"><i>Flickering from putting cacti on a flat dirt block, but when the column of that block is set to grass with blue ground.</i></td>
     </tr>
 </table>
+
+> [!NOTE]
+> "Blue ground" is a modifier. It still works on the same column rules, but instead it's an on-off switch that affects every grass block in the column. That means it can change already put grass blocks retrospectively.
