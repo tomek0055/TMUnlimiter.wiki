@@ -121,7 +121,7 @@ Here's an another example: this time we're placing a hill first, then a flat dir
 There are two things that happen differently here. First of all, although the dirt hill spans multiple blocks in height, it is only one height that makes the block you put turn into a ground variant. In the case of the dirt hill, only the top of the block will do this. The second difference is that hills do **not** change the type of ground - this hill will still keep the grass ground, despite it being dirt.
 
 > [!NOTE]
-> In this tutorial we've been putting blocks from bottom to top, but it is obviously possible to do this the other way around. Flat dirt placed below the dirt hill block will still turn the column to dirt. The only change here is that blocks placed on the dirt hill will be automatically in a ground variant instead of air variant, as we are above the column state level.
+> In this tutorial we've been putting blocks from bottom to top, but it is obviously possible to do this the other way around. Flat dirt placed below the dirt hill block will still turn the column to dirt. The only change here is that blocks placed on the dirt hill will be automatically in a ground variant instead of air variant, as we are now above the column state level.
 
 > [!WARNING]
 > Beware of blocks with ground! Their ground will change according to the current column state, but not according to the block you are placing them on. This might result in ugly flickers like below. Manage your column state well when you're building terrain above other terrain to avoid that.
