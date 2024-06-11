@@ -41,7 +41,7 @@ Before we get into 2.0-specific features, it's important to understand how base 
 
 <table align="center">
     <tr>
-        <td align="center"><https://github.com/tomek0055/TMUnlimiter/assets/109384329/abee96cb-c359-4162-8514-9c6a544cd019"></td>
+        <td align="center"><img src="https://github.com/tomek0055/TMUnlimiter/assets/109384329/abee96cb-c359-4162-8514-9c6a544cd019"></td>
     </tr>
     <tr>
         <td align="center"><i>Example number 1: grass base ground below dirt below grass, placed in that order.</i></td>
