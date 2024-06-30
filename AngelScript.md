@@ -29,6 +29,10 @@ const Console@ console;
 ```angelscript
 const GameBlock@ const getStartBlock(const GameChallenge@ challenge);
 ```
+
+This callback is executed when the ``Randomized start points`` option is enabled and the player is about to be placed on the start.
+If the callback function would return null or the block that is not the start or multilap block, the logic will randomize the start block from the pool of available start blocks placed on the map instead.
+This callback is executed before [onStart callback](#onstart).
 ## onTick
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -36,6 +40,8 @@ const GameBlock@ const getStartBlock(const GameChallenge@ challenge);
 ```angelscript
 void onTick(TrackManiaRace@ race);
 ```
+
+This callback is executed every simulation tick after the countdown has reached ``Go!``.
 ## onBindInputEvent
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -43,6 +49,18 @@ void onTick(TrackManiaRace@ race);
 ```angelscript
 bool onBindInputEvent(TrackManiaRace@ race, BindInputEvent@ inputEvent, uint eventTime);
 ```
+
+This callback is executed when the player presses (or unpresses) a predefined input during the race (excluding vehicle inputs that are called in [onVehicleInputEvent callback](#onvehicleinputevent)).
+
+Some input events can be cancelled by simply returning ``true`` from the callback, otherwise an exception will be thrown:
+- ``MouseX`` input event (moving the mouse cursor on the X axis).
+- ``MouseY`` input event (moving the mouse cursor on the Y axis).
+- ``Respawn`` input event (pressing the respawn key bind).
+- ``Horn`` input event (pressing the horn key bind).
+
+> [!WARNING]
+> It is known that the game does not fire unpress input events when the input mapping has been changed (for example, by going to the pause menu).
+
 ## onVehicleInputEvent
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -50,6 +68,8 @@ bool onBindInputEvent(TrackManiaRace@ race, BindInputEvent@ inputEvent, uint eve
 ```angelscript
 void onVehicleInputEvent(TrackManiaRace@ race, VehicleInputEvent@ inputEvent, uint eventTime);
 ```
+
+This callback is executed every simulation tick for each available vehicle input. From there you can change the input values to complete different ones.
 ## onVehicleCollision
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -57,6 +77,8 @@ void onVehicleInputEvent(TrackManiaRace@ race, VehicleInputEvent@ inputEvent, ui
 ```angelscript
 bool onVehicleCollision(TrackManiaRace@ race, PhysicalContact@ physicalContact);
 ```
+
+This callback is executed whenever the player's vehicle collides with an object. This callback can prevent this event from being passed to the vehicle itself by returning ``true`` value.
 ## onChat
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -64,6 +86,15 @@ bool onVehicleCollision(TrackManiaRace@ race, PhysicalContact@ physicalContact);
 ```angelscript
 void onChat(TrackManiaRace@ race, TrackManiaPlayer@ player, const string&in message);
 ```
+
+This callback is executed every time when the player receives a message on the chat.
+
+> [!WARNING]
+> If the server is using manual chat routing, the player will always be the server.
+
+> [!WARNING]
+> Any changes to the game physics will result in non-deterministic behaviour.
+
 ## onStart
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -71,6 +102,8 @@ void onChat(TrackManiaRace@ race, TrackManiaPlayer@ player, const string&in mess
 ```angelscript
 void onStart(TrackManiaRace@ race);
 ```
+
+This callback is executed when the player is about to start.
 ## onCheckPoint
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -78,6 +111,8 @@ void onStart(TrackManiaRace@ race);
 ```angelscript
 void onCheckPoint(TrackManiaRace@ race, GameBlock@ checkPointBlock);
 ```
+
+This callback is executed when the player passes a checkpoint block.
 ## onLap
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -85,6 +120,8 @@ void onCheckPoint(TrackManiaRace@ race, GameBlock@ checkPointBlock);
 ```angelscript
 void onLap(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```
+
+This callback is executed when the player has completed a lap.
 ## onFinish
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -92,6 +129,8 @@ void onLap(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```angelscript
 void onFinish(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```
+
+This callback is executed when the player finishes a map.
 ## onTunnelDataReceived
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -99,6 +138,12 @@ void onFinish(TrackManiaRace@ race, GameBlock@ finishBlock);
 ```angelscript
 void onTunnelDataReceived(TrackManiaRace@ race, const ReadableStream&in stream);
 ```
+
+This callback is executed when the player receives a tunnel data from the server.
+
+> [!WARNING]
+> Any changes to the game physics will result in non-deterministic behaviour.
+
 ## onFrame
 > [!NOTE]
 > *Can only be applied to the ``Core`` module.*
@@ -106,22 +151,35 @@ void onTunnelDataReceived(TrackManiaRace@ race, const ReadableStream&in stream);
 ```angelscript
 void onFrame(TrackManiaRace@ race, GameCamVal& camVal);
 ```
+
+This callback is executed every game frame.
+
+> [!WARNING]
+> Any changes to the game physics will result in non-deterministic behaviour.
+
 ## onTriggerGroupCondition
-> [!NOTE]
-> *Can only be applied to the ``Core`` module.*
-
-
-```angelscript
-bool onTriggerGroupCondition(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
-```
-## onTriggerGroupEnter
 > [!NOTE]
 > *Can be used with **all** modules*
 
 
 ```angelscript
+bool onTriggerGroupCondition(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
+```
+
+This callback is executed each time the player touches the trigger group before an event is more accurately dispatched. The result of the function prevents further processing of the trigger block on that particular tick.
+
+> [!WARNING]
+> The ``triggerBlock`` argument is not always guaranteed to be non-null. If you want to use ``triggerBlock`` do a null check on it before.
+
+## onTriggerGroupEnter
+> [!NOTE]
+> *Can be used with **all** modules*
+
+```angelscript
 void onTriggerGroupEnter(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
 ```
+
+This callback is executed when the player enters to the trigger group.
 ## onTriggerGroupInside
 > [!NOTE]
 > *Can be used with **all** modules*
@@ -130,6 +188,8 @@ void onTriggerGroupEnter(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameB
 ```angelscript
 void onTriggerGroupInside(TrackManiaRace@ race, TriggerGroup@ triggerGroup, GameBlock@ triggerBlock);
 ```
+
+This callback is executed every tick when the player is inside of the trigger group.
 ## onTriggerGroupLeave
 > [!NOTE]
 > *Can be used with **all** modules*
@@ -138,6 +198,8 @@ void onTriggerGroupInside(TrackManiaRace@ race, TriggerGroup@ triggerGroup, Game
 ```angelscript
 void onTriggerGroupLeave(TrackManiaRace@ race, TriggerGroup@ triggerGroup);
 ```
+
+This callback is executed when the player leaves from the trigger group.
 ## onParameterSetCall
 > [!NOTE]
 > *Can be used with **all** modules*
@@ -147,6 +209,7 @@ void onTriggerGroupLeave(TrackManiaRace@ race, TriggerGroup@ triggerGroup);
 void onParameterSetCall(TrackManiaRace@ race);
 ```
 
+This callback is executed when the parameter set calls the script module specified in the parameter.
 # Class list
 ## class string
 ``string`` is an object representation of text.
