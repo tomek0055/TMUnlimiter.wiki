@@ -420,18 +420,53 @@ const uint size;
 const uint currentOffset;
 ```
 ## class array<T>
-``array``
+The ``array<T>`` class represents a generic list of elements of type ``T``.
 ### Methods
 ```angelscript
-~array();
-array(int&in type);
+array();
+```
+Array default constructor, without elements.
+***
+```angelscript
+array() { repeat T };
+```
+Array list constructor with elements specified within a ``repeat`` block.
+***
+```angelscript
 uint add(const T&in value);
+```
+Adds an element to the array.
+***
+```angelscript
 void removeAt(uint index, uint count = 1);
+```
+Removes ``count`` elements from the array at the specified ``index``.
+***
+```angelscript
 T& opIndex(uint index);
 const T& opIndex(uint index) const;
+```
+Returns an element from the array at the specified ``index``.
+***
+```angelscript
 string toString() const;
+```
+Returns string representation of the array.
+***
+```angelscript
 array<T>& opAssign(const array<T>&in other);
+```
+Assignment operation between two arrays of the same ``T`` type.
+***
+```angelscript
 void insertAt(uint index, const T&in value);
+```
+Inserts an element at the specified ``index``.
+***
+> [!NOTE]
+> *Available in TMUnlimiter 2.0 track version only*
+
+```angelscript
 uint find(const bool&in value) const;
 uint find(const int8&in value) const;
 uint find(const int16&in value) const;
@@ -455,10 +490,20 @@ uint find(const ReadableStream&in value) const;
 uint find(const WritableStream&in value) const;
 uint find(const TrackManiaPlayer::CheckPointTimeScore&in value) const;
 ```
+Returns the index of the element in the array. If nothing is found, the result is -1.
+***
+> [!NOTE]
+> *Available from TMUnlimiter 2.1 track version*
+
+```angelscript
+uint find(const T&in value) const;
+```
+Returns the index of the element in the array. If nothing is found, the result is -1.
 ### Fields
 ```angelscript
 const uint length;
 ```
+The number of elements in an array.
 ## class GameCamVal
 ``GameCamVal``
 ### Methods
