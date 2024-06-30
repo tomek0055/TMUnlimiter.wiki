@@ -833,32 +833,110 @@ string get_name() const property;
 ### Fields
 This class does not have fields.
 ## class GameChallenge
-``GameChallenge``
+The ``GameChallenge`` class represents a challenge (also known as a track or map) that is being played on.
 ### Methods
 ```angelscript
-string get_challengeId() const property;
-string get_challengeCollection() const property;
-string get_challengeAuthor() const property;
-string get_decorationId() const property;
-string get_decorationCollection() const property;
-string get_decorationAuthor() const property;
-string get_vehicleId() const property;
-string get_vehicleCollection() const property;
-string get_vehicleAuthor() const property;
+string get_challengeId() const property; // or `challenge.challengeId`
+```
+This property returns the identifier of the challenge, for example: ``BeySZdnfuSh4nHY5xztiXLmlrXe``
+***
+```angelscript
+string get_challengeCollection() const property; // or `challenge.challengeCollection`
+```
+This property returns the collection of the challenge, for example: ``Stadium``
+***
+```angelscript
+string get_challengeAuthor() const property; // or `challenge.challengeAuthor`
+```
+This property returns the author of the challenge, for example: ``Nadeo``
+***
+```angelscript
+string get_decorationId() const property; // or `challenge.decorationId`
+```
+This property returns the identifier of the decoration in the challenge, for example: ``Day``
+***
+```angelscript
+string get_decorationCollection() const property; // or `challenge.decorationCollection`
+```
+This property returns the collection of the decoration in the challenge, for example: ``Stadium``
+***
+```angelscript
+string get_decorationAuthor() const property; // or `challenge.decorationAuthor`
+```
+This property returns the author of the decoration in the challenge, for example: ``Nadeo``
+***
+```angelscript
+string get_vehicleId() const property; // or `challenge.vehicleId`
+```
+This property returns the identifier of the vehicle in the challenge, for example: ``StadiumCar``
+***
+```angelscript
+string get_vehicleCollection() const property; // or `challenge.vehicleCollection`
+```
+This property returns the collection of the vehicle in the challenge, for example: ``Vehicles``
+***
+```angelscript
+string get_vehicleAuthor() const property; // or `challenge.vehicleAuthor`
+```
+This property returns the author of the vehicle in the challenge, for example: ``Nadeo``
+***
+```angelscript
 const BlockGroup@ const getBlockGroup(const string&in blockGroupName) const;
+```
+This method returns a [BlockGroup](#class-blockgroup) instance representing the block group. If the block group with the given ``blockGroupName`` does not exist, the method returns null.
+***
+```angelscript
 const ParameterSet@ const getParameterSet(const string&in parameterSetName) const;
+```
+This method returns a [ParameterSet](#class-parameterset) instance representing the parameter set. If the parameter set with the given ``parameterSetName`` does not exist, the method returns null.
+***
+```angelscript
 const TriggerGroup@ const getTriggerGroup(const string&in triggerGroupName) const;
 ```
+This method returns a [TriggerGroup](#class-triggergroup) instance representing the trigger group. If the trigger group with the given ``triggerGroupName`` does not exist, the method returns null.
 ### Fields
 ```angelscript
 const array<GameBlock@ const> blocks;
+```
+The array of blocks placed on this challenge. Blocks are not guaranteed to be in the same place within the array due to challenge modifications or challenge reloads.
+***
+```angelscript
 const Nat3 size;
+```
+The size of the build area on this challenge.
+***
+```angelscript
 const string name;
+```
+The name of the challenge.
+***
+> [!NOTE]
+> *Available from TMUnlimiter 2.1 track version*
+
+```angelscript
+const string comments
+```
+The comments to the challenge.
+***
+```angelscript
 MediaTrackerClip@ const introClip;
+```
+The [MediaTrackerClip](#class-mediatrackerclip) instance of the intro clip sequence. This field is null if no intro clip sequence has been created.
+***
+```angelscript
 MediaTrackerClip@ const globalClip;
+```
+The [MediaTrackerClip](#class-mediatrackerclip) instance of the global clip sequence. This field is null if no global clip sequence has been created.
+***
+```angelscript
 MediaTrackerClipGroup@ const inGameClipGroup;
+```
+The [MediaTrackerClipGroup](#class-mediatrackerclipgroup) instance of the in-game clip sequence. This field is null if no in-game clip sequence has been created.
+***
+```angelscript
 MediaTrackerClipGroup@ const endRaceClipGroup;
 ```
+The [MediaTrackerClipGroup](#class-mediatrackerclipgroup) instance of the outro clip sequence. This field is null if no outro clip sequence has been created.
 ## class HmsStateDyna
 ``HmsStateDyna``
 ### Methods
