@@ -724,23 +724,53 @@ enum WaypointType
 }
 ```
 ## class GameBlock
-``GameBlock``
+The ``GameBlock`` class represents a single block placed on the map.
 ### Methods
 ```angelscript
-string get_id() const property;
-string get_collection() const property;
-string get_author() const property;
+string get_id() const property; // or `block.id`
+```
+Returns the identifier of the block, for example: ``StadiumCirucitBase``
+***
+```angelscript
+string get_collection() const property; // or `block.collection`
+```
+Returns the collection of the block, for example: ``Stadium``
+***
+```angelscript
+string get_author() const property; // or `block.author`
+```
+Returns the author of the block, for example: ``Nadeo``
+***
+```angelscript
 GameBlockState@ const getBlockState();
 const GameBlockState@ const getBlockState() const;
-const BlockSettings@ const get_blockSettings() const property;
 ```
+This property returns a [GameBlockState](#class-gameblockstate) instance that allows the user to manipulate the block during the race.
+***
+```angelscript
+const BlockSettings@ const get_blockSettings() const property; // or `block.blockSettings`
+```
+This property returns a [BlockSettings](#class-blocksettings) instance representing [[TMUnlimiter specific features]] set for the block before it was placed on the map. If the block has no [[TMUnlimiter specific features]] set, then this property returns null.
 ### Fields
 ```angelscript
 const BlockType blockType;
+```
+Returns the [BlockType](#enum-blocktype) of the placed block.
+***
+```angelscript
 const WaypointType waypointType;
+```
+Returns the [WaypointType](#enum-waypointtype) of the placed block.
+***
+```angelscript
 const Nat3 coord;
+```
+Returns the placement coordinates of the placed block.
+***
+```angelscript
 const CardinalDir direction;
 ```
+Returns the cardinal direction of the placed block.
 ## class ParameterSet
 ``ParameterSet``
 ### Methods
