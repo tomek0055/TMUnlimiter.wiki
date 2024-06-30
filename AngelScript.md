@@ -755,22 +755,22 @@ This property returns a [BlockSettings](#class-blocksettings) instance represent
 ```angelscript
 const BlockType blockType;
 ```
-Returns the [BlockType](#enum-blocktype) of the placed block.
+The [BlockType](#enum-blocktype) of the placed block.
 ***
 ```angelscript
 const WaypointType waypointType;
 ```
-Returns the [WaypointType](#enum-waypointtype) of the placed block.
+The [WaypointType](#enum-waypointtype) of the placed block.
 ***
 ```angelscript
 const Nat3 coord;
 ```
-Returns the placement coordinates of the placed block.
+The placement coordinates of the placed block.
 ***
 ```angelscript
 const CardinalDir direction;
 ```
-Returns the cardinal direction of the placed block.
+The cardinal direction of the placed block.
 ## class ParameterSet
 ``ParameterSet``
 ### Methods
