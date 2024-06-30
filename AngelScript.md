@@ -435,7 +435,7 @@ Array list constructor with elements specified within a ``repeat`` block.
 ```angelscript
 uint add(const T&in value);
 ```
-Adds an element to the array.
+Adds an element to the array. Returns the number of elements in the array.
 ***
 ```angelscript
 void removeAt(uint index, uint count = 1);
