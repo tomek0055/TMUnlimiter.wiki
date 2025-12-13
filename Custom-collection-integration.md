@@ -4,6 +4,7 @@ To integrate a custom collection with TMUnlimiter, you need to add **0x3f'007'00
 
 This integration is compatible with TMUnlimiter version 2.0.6 and above. Earlier versions of the TMUnlimiter do not support custom collections.
 
+```
 Header chunk (0x3f'007'000):
 |
 |- Real: SquareSize                      # Size of the block square in XZ axis.
@@ -30,3 +31,4 @@ if DecorationsInfo.length > 1
 |- MwId[] ReplacementZoneIds             # Replacement zone identifiers (On Stadium: "StadiumDirt")
 |- Nat32[] ObjectsToRemove_SkyOnly       # Object scene indices that should be removed from the scene when decoration visibility is set to "Sky"
 |- Nat32[] ObjectsToRemove_WarpOnly      # Object scene indices that should be removed from the scene when decoration visibility is set to "Background"
+```
